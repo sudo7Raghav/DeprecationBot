@@ -1,0 +1,87 @@
+id: openai.assistants.v2->responses.v1
+provider: openai
+sunset_date: "2026-08-26"
+source_doc: "https://developers.openai.com/api/docs/assistants/migration"
+verified_on: "2026-07-24"
+
+detect:
+  requires_any:
+    - beta.assistants.create
+    - beta.threads.create
+
+map:
+  # ---- Threads -> Conversations (fully automatable) ----
+  "beta.threads.create":
+    target: "conversations.create"
+    kwargs:
+      messages: items        # messages= becomes items=
+      metadata: metadata     # unchanged
+    confidence: high
+
+  # ---- Messages -> input items ----
+  "beta.threads.messages.create":
+    target: INLINE_INTO_RESPONSE
+    note: >
+      Collapses into the input= list of responses.create.
+      role and content carry over unchanged.
+    confidence: high
+
+  "beta.threads.messages.list":
+    target: "response.output_text"
+    note: >
+      Reading the reply becomes response.output_text.
+      Code doing messages[-1].content becomes response.output_text.
+    confidence: high
+
+  # ---- Runs -> Responses (fully automatable) ----
+  "beta.threads.runs.create":
+    target: "responses.create"
+    kwargs:
+      thread_id: conversation   # thread_id=t.id -> conversation=conv.id
+      assistant_id: DROP        # config inlined instead, see below
+    note: >
+      DELETE the polling loop. responses.create returns the completed
+      result directly - there is no queued/in_progress state to poll.
+    confidence: high
+
+  "beta.threads.runs.create_and_poll":
+    target: "responses.create"
+    same_as: "beta.threads.runs.create"
+    confidence: high
+
+  "beta.threads.runs.retrieve":
+    target: DELETE
+    note: "Polling obsolete. Remove call and enclosing while loop."
+    confidence: high
+
+  # ---- Assistants: inline, do NOT create prompt objects ----
+  "beta.assistants.create":
+    target: INLINE_CONFIG
+    note: >
+      OpenAI's guide says create a Prompt in the dashboard. Do NOT follow
+      this. Prompts are dashboard-only (unautomatable) AND are themselves
+      deprecated as of 2026-06-03. Instead inline model/instructions/tools
+      directly into responses.create.
+    kwargs:
+      model: model
+      instructions: instructions
+      tools: tools
+    confidence: high
+
+  "beta.assistants.retrieve":
+    target: DEFER
+    note: "Assistant loaded by ID at runtime; config not statically visible."
+    confidence: none
+
+invariants:
+  - model_string_preserved
+  - instructions_text_preserved
+  - tool_schemas_preserved
+  - message_order_preserved
+
+defer_if:
+  - streaming_used                  # stream=True; SSE event semantics changed
+  - file_search_tool_used           # vector_store_ids wiring differs
+  - submit_tool_outputs_used        # tool loop is now explicit
+  - assistant_id_from_env_or_db     # e.g. os.getenv("ASSISTANT_ID")
+  - thread_id_persisted_externally  # old thread_ ids need backfill
