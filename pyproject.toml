@@ -17,6 +17,9 @@ dev = ["pytest>=7.4.0", "pytest-cov"]
 [project.scripts]
 deprecationbot = "deprecationbot.cli:main"
 
+[tool.setuptools.packages.find]
+include = ["deprecationbot", "deprecationbot.*"]
+
 [build-system]
 requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
