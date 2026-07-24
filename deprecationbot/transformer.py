@@ -86,13 +86,33 @@ REWRITTEN CODE (return ONLY the complete file, no fences, no explanation):
 
 
 def _get_deepseek_client():
-    """Create an Anthropic client pointed at DeepSeek's API."""
+    """Create an Anthropic client pointed at DeepSeek's API.
+
+    Validates the API key presence and format before attempting connections.
+    Uses the DeepSeek Anthropic-compatible endpoint.
+
+    Raises:
+        RuntimeError: If DEEPSEEK_API_KEY is missing, empty, or malformed.
+    """
     import anthropic
 
-    api_key = os.environ.get("DEEPSEEK_API_KEY")
+    api_key = os.environ.get("DEEPSEEK_API_KEY", "").strip()
     if not api_key:
         raise RuntimeError(
-            "DEEPSEEK_API_KEY environment variable is not set"
+            "DEEPSEEK_API_KEY is not set.\n\n"
+            "Create a .env file in the project root with:\n"
+            "  DEEPSEEK_API_KEY=sk-your-key-here\n\n"
+            "Or export it directly:\n"
+            "  export DEEPSEEK_API_KEY=sk-your-key-here"
+        )
+
+    # Basic format validation: DeepSeek keys start with 'sk-'
+    if not api_key.startswith("sk-"):
+        raise RuntimeError(
+            "DEEPSEEK_API_KEY does not look like a valid API key.\n"
+            "DeepSeek keys start with 'sk-'. "
+            f"Got: {api_key[:8]}... (length {len(api_key)})\n\n"
+            "Check your .env file or environment variable."
         )
 
     return anthropic.Anthropic(
@@ -127,12 +147,12 @@ def transform_unit(
     Returns:
         TransformResult with status and (if ok) the new source code.
     """
-    if client is None:
-        client = _get_deepseek_client()
-
-    prompt = build_prompt(unit, source, recipe)
-
     try:
+        if client is None:
+            client = _get_deepseek_client()
+
+        prompt = build_prompt(unit, source, recipe)
+
         resp = client.messages.create(
             model="deepseek-v4-pro",
             max_tokens=4000,
@@ -152,7 +172,32 @@ def transform_unit(
         return TransformResult(status="ok", new_source=cleaned)
 
     except Exception as e:
-        return TransformResult(status="error", reason=str(e))
+        error_str = str(e)
+        # Provide actionable messages for common auth failures
+        if "401" in error_str or "Authentication" in error_str:
+            return TransformResult(
+                status="error",
+                reason=(
+                    f"Authentication failed (401).\n\n"
+                    f"The DEEPSEEK_API_KEY was rejected. Possible causes:\n"
+                    f"  1. The key is invalid, expired, or revoked.\n"
+                    f"  2. The key format is incorrect "
+                    f"(DeepSeek keys start with 'sk-').\n"
+                    f"  3. The .env file contains a placeholder value.\n\n"
+                    f"Check your key at: https://platform.deepseek.com/api_keys\n\n"
+                    f"Original error: {error_str}"
+                ),
+            )
+        if "403" in error_str:
+            return TransformResult(
+                status="error",
+                reason=(
+                    f"Access denied (403). Your API key may not have "
+                    f"permission to use the DeepSeek Anthropic-compatible API.\n"
+                    f"Original error: {error_str}"
+                ),
+            )
+        return TransformResult(status="error", reason=error_str)
 
 
 def apply_transform(

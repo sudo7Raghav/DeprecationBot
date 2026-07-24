@@ -494,6 +494,11 @@ def pr(ctx, repo, yes, recipe_path):
 
 def main():
     """Entry point."""
+    # Load .env before anything else, but don't overwrite existing env vars
+    import importlib.util
+    if importlib.util.find_spec("dotenv"):
+        from dotenv import load_dotenv
+        load_dotenv(override=False)
     cli(obj={})
 
 
