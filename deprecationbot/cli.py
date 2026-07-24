@@ -25,6 +25,7 @@ from deprecationbot.verifier import (
     check_syntax,
     extract_invariants,
     compare_invariants,
+    aggregate_reports,
     render_report,
 )
 from deprecationbot.pr import (
@@ -404,10 +405,12 @@ def pr(ctx, repo, yes, recipe_path):
     import libcst as cst
 
     recipe = load_recipe(recipe_path)
-    modified_files: list[str] = []
+    # filepath -> (original_source, new_source) — stored in memory for Gate 2 diff
+    modified_files: dict[str, tuple[str, str]] = {}
     all_deferred: list[str] = []
     total_units = 0
-    final_report = None
+    verification_reports: list = []  # Gate 4: collect ALL reports
+    any_unit_verified = False  # Gate 3: track whether any unit reached verification
 
     files = set(d.file_path for d in detections)
     for filepath in files:
@@ -418,9 +421,11 @@ def pr(ctx, repo, yes, recipe_path):
         # Bind
         try:
             with open(filepath, "r", encoding="utf-8") as f:
-                src = f.read()
+                orig_src = f.read()
         except OSError:
             continue
+
+        src = orig_src  # preserve original for diff later
 
         wrapper = cst.MetadataWrapper(cst.parse_module(src))
         client_names = find_openai_clients(wrapper.module, wrapper)
@@ -443,43 +448,92 @@ def pr(ctx, repo, yes, recipe_path):
                 continue
 
             if result.new_source:
-                # Verify
+                any_unit_verified = True  # Gate 3: we reached at least one verification
+
+                # Gate 5: whole-file safety — reject syntactically invalid LLM output
+                ok_syntax, syntax_err = check_syntax(result.new_source)
+                if not ok_syntax:
+                    console.print(
+                        f"[red]Syntax error in LLM output for {filepath}: "
+                        f"{syntax_err}[/red]"
+                    )
+                    console.print(
+                        "[red]Refusing to use broken LLM output. "
+                        "The model may have returned a fragment.[/red]"
+                    )
+                    sys.exit(EXIT_VERIFY_FAILED)
+
+                # Verify invariants
                 old_inv = extract_invariants(src)
                 new_inv = extract_invariants(result.new_source)
                 report = compare_invariants(old_inv, new_inv)
-                final_report = report
+
+                # Gate 4: collect ALL reports, not just the last one
+                verification_reports.append(report)
 
                 if report.passed:
                     final_source = apply_transform(src, unit, result.new_source)
-                    with open(filepath, "w", encoding="utf-8") as f:
-                        f.write(final_source)
-                    modified_files.append(filepath)
+
+                    # Gate 1: syntax gate on the final output before committing
+                    ok_syntax, syntax_err = check_syntax(final_source)
+                    if not ok_syntax:
+                        console.print(
+                            f"[red]Syntax error in transformed {filepath}: "
+                            f"{syntax_err}[/red]"
+                        )
+                        console.print("[red]Refusing to commit broken Python.[/red]")
+                        sys.exit(EXIT_VERIFY_FAILED)
+
+                    modified_files[filepath] = (orig_src, final_source)
                     console.print(f"[green]Migrated {filepath}[/green]")
                 else:
                     console.print(f"[red]Verification failed for {filepath}[/red]")
+                    console.print(render_report(report))
                     sys.exit(EXIT_VERIFY_FAILED)
+
+    # Gate 3: refuse if no unit was verified
+    if not any_unit_verified:
+        console.print(
+            "[red]No migration units were successfully verified. "
+            "All units were either deferred or errored.[/red]"
+        )
+        console.print("[yellow]Refusing to open a PR with unverified changes.[/yellow]")
+        sys.exit(EXIT_VERIFY_FAILED)
 
     if not modified_files:
         console.print("[yellow]No files were modified.[/yellow]")
         sys.exit(EXIT_NOTHING_DETECTED)
 
-    # Safety rail 3: Ensure only affected files touched
+    # Gate 4: aggregate all reports
+    final_report = aggregate_reports(verification_reports)
+
+    # Gate 2: diff preview before any files are written
+    console.print("[dim]--- Changes to be committed ---[/dim]")
+    import difflib
+    for filepath, (orig, new) in modified_files.items():
+        diff = difflib.unified_diff(
+            orig.splitlines(keepends=True),
+            new.splitlines(keepends=True),
+            fromfile=filepath,
+            tofile=f"{filepath} (migrated)",
+        )
+        console.print("".join(diff))
+
     console.print(f"[dim]Modified {len(modified_files)} file(s)[/dim]")
+
+    # Write changes to disk
+    for filepath, (_, new_source) in modified_files.items():
+        with open(filepath, "w", encoding="utf-8") as f:
+            f.write(new_source)
 
     # Branch and commit
     branch = "deprecationbot/assistants-migration"
     create_branch(local_path, branch)
 
     commit_msg = "Migrate Assistants API → Responses API (DeprecationBot)"
-    commit_changes(local_path, commit_msg, modified_files)
+    commit_changes(local_path, commit_msg, list(modified_files.keys()))
 
     # Build PR body
-    if final_report is None:
-        final_report = (
-            __import__("deprecationbot.verifier", fromlist=["VerificationReport"])
-            .VerificationReport(passed=True, checks=[])
-        )
-
     body = build_pr_body(
         total_units, final_report, all_deferred, "2026-08-26"
     )

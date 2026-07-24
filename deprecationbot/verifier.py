@@ -330,6 +330,44 @@ def compare_invariants(
     return VerificationReport(passed=passed, checks=checks)
 
 
+def aggregate_reports(
+    reports: list[VerificationReport],
+) -> VerificationReport:
+    """Combine multiple verification reports into one.
+
+    - Overall passes only if EVERY report passes.
+    - Checks are concatenated and prefixed with unit labels.
+    """
+    if not reports:
+        return VerificationReport(
+            passed=False,
+            checks=[
+                Check(
+                    name="verification",
+                    passed=False,
+                    detail="No units were verified.",
+                )
+            ],
+        )
+
+    all_checks: list[Check] = []
+    all_passed = True
+
+    for i, report in enumerate(reports, 1):
+        for check in report.checks:
+            all_checks.append(
+                Check(
+                    name=f"unit_{i}:{check.name}",
+                    passed=check.passed,
+                    detail=check.detail,
+                )
+            )
+        if not report.passed:
+            all_passed = False
+
+    return VerificationReport(passed=all_passed, checks=all_checks)
+
+
 def render_report(report: VerificationReport) -> str:
     """Render a VerificationReport as markdown for PR body inclusion."""
     lines = ["## Verification Report", ""]
