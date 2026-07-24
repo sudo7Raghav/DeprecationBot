@@ -160,7 +160,19 @@ def transform_unit(
             messages=[{"role": "user", "content": prompt}],
         )
 
-        raw_output = resp.content[0].text
+        # DeepSeek returns mixed content blocks (TextBlock + ThinkingBlock).
+        # Only TextBlock has a .text attribute. Collect all text blocks.
+        text_blocks = [
+            block.text
+            for block in resp.content
+            if hasattr(block, "text")
+        ]
+        if not text_blocks:
+            return TransformResult(
+                status="error",
+                reason="LLM response contained no text content.",
+            )
+        raw_output = "".join(text_blocks)
         cleaned = _strip_markdown_fences(raw_output)
 
         if cleaned.startswith("DEFER:"):
