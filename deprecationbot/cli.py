@@ -236,6 +236,24 @@ def migrate(ctx, path, write, recipe_path):
                 console.print(f"[red]ERROR: {result.reason}[/red]")
                 continue
 
+            # Show the generated output first, then verify
+            if result.new_source:
+                if write:
+                    pass  # Will write after verification passes
+                else:
+                    # Dry run — show diff
+                    final = apply_transform(source, unit, result.new_source)
+                    console.print("[dim]--- Dry run diff ---[/dim]")
+                    import difflib
+
+                    diff = difflib.unified_diff(
+                        source.splitlines(keepends=True),
+                        final.splitlines(keepends=True),
+                        fromfile=str(path_obj),
+                        tofile=str(path_obj) + " (migrated)",
+                    )
+                    console.print("".join(diff))
+
             # Verify
             old_inv = extract_invariants(source)
             new_inv = extract_invariants(result.new_source or "")
@@ -244,28 +262,19 @@ def migrate(ctx, path, write, recipe_path):
             console.print(render_report(report))
 
             if not report.passed:
-                console.print("[red]Verification FAILED — not writing.[/red]")
-                if not write:
-                    sys.exit(EXIT_VERIFY_FAILED)
-
-            if write:
-                if result.new_source:
-                    final = apply_transform(source, unit, result.new_source)
-                    path_obj.write_text(final, encoding="utf-8")
-                    console.print(f"[green]Written to {path_obj}[/green]")
-            else:
-                # Dry run — show diff
-                if result.new_source:
-                    final = apply_transform(source, unit, result.new_source)
-                    console.print("[dim]--- Dry run diff ---[/dim]")
-                    import difflib
-                    diff = difflib.unified_diff(
-                        source.splitlines(keepends=True),
-                        final.splitlines(keepends=True),
-                        fromfile=str(path_obj),
-                        tofile=str(path_obj) + " (migrated)",
+                console.print(
+                    "[red]Verification FAILED — changes not applied.[/red]"
+                )
+                if write:
+                    console.print(
+                        "[yellow]Use --dry-run to inspect the diff before forcing.[/yellow]"
                     )
-                    console.print("".join(diff))
+                sys.exit(EXIT_VERIFY_FAILED)
+
+            if write and result.new_source:
+                final = apply_transform(source, unit, result.new_source)
+                path_obj.write_text(final, encoding="utf-8")
+                console.print(f"[green]Written to {path_obj}[/green]")
 
         if not write:
             console.print("\n[dim]Dry run complete. Use --write to apply.[/dim]")

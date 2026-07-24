@@ -69,7 +69,6 @@ def fork_and_clone(repo: str, workdir: str) -> str:
             repo,
             "--clone",
             "--remote",
-            "--default-branch-only",
         ],
         cwd=workdir,
         capture_output=True,

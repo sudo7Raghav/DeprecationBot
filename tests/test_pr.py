@@ -73,3 +73,5 @@ def test_fork_calls_gh(mock_run, tmp_path):
     args = mock_run.call_args[0][0]
     assert "gh" in args[0]
     assert "fork" in args
+    # Regression: --default-branch-only was removed in gh CLI v2.45+
+    assert "--default-branch-only" not in args
