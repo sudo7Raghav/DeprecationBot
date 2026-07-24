@@ -51,7 +51,13 @@ def test_transform_strips_markdown_fences():
     assert "```" not in res.new_source
 
 
-def test_apply_transform_preserves_comments():
+def test_apply_transform_returns_new_code_directly():
+    """When the LLM returns a complete file, apply_transform returns it directly."""
     src = "# keep me\nfrom openai import OpenAI\nclient = OpenAI()\nx = 1\n"
-    out = apply_transform(src, None, "x = 2")
-    assert "# keep me" in out
+    new_code = "# rewritten\nfrom openai import OpenAI\nclient = OpenAI()\nresponse = client.responses.create(model='gpt-4o')\n"
+    out = apply_transform(src, None, new_code)
+    assert out == new_code, "apply_transform should return new_code as-is when LLM returns complete file"
+    # New code contains one copy of each statement (no splicing of original)
+    assert out.count("from openai import OpenAI") == 1
+    assert "# rewritten" in out
+    assert "client.responses.create" in out

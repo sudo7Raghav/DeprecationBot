@@ -233,96 +233,11 @@ def apply_transform(
     """
     import libcst as cst
 
-    if unit is None or not unit.detections:
-        # Simplified path: preserve leading comments from original
-        lines = original_source.split("\n")
-        comment_lines = []
-        for line in lines:
-            stripped = line.strip()
-            if stripped.startswith("#") or stripped == "":
-                comment_lines.append(line)
-            else:
-                break
-        prefix = "\n".join(comment_lines)
-        if prefix:
-            return prefix + "\n" + new_code
-        return new_code
-
-    # Use libcst to replace the statements matching the detections' line ranges
-    min_line = min(d.line for d in unit.detections)
-    max_line = max(d.line for d in unit.detections)
-
-    class _StatementReplacer(cst.CSTTransformer):
-        METADATA_DEPENDENCIES = (cst.metadata.PositionProvider,)
-
-        def __init__(self, min_l: int, max_l: int, replacement: str):
-            self.min_line = min_l
-            self.max_line = max_l
-            self.replacement = replacement
-            self.replaced = False
-
-        def leave_SimpleStatementLine(
-            self,
-            original_node: cst.SimpleStatementLine,
-            updated_node: cst.SimpleStatementLine,
-        ) -> cst.CSTNode:
-            if self.replaced:
-                return updated_node
-
-            pos = self.get_metadata(
-                cst.metadata.PositionProvider, original_node
-            )
-            if pos and self.min_line <= pos.start.line <= self.max_line:
-                first = True
-                for _ in original_node.body:
-                    if first:
-                        self.replaced = True
-                        # Parse replacement into statements
-                        new_module = cst.parse_module(self.replacement + "\n")
-                        new_body = list(new_module.body)
-                        if new_body:
-                            return cst.FlattenSentinel(new_body)
-                    first = False
-            return updated_node
-
-    try:
-        module = cst.parse_module(original_source)
-    except cst.ParserSyntaxError:
-        return original_source
-
-    wrapper = cst.MetadataWrapper(module)
-    replacer = _StatementReplacer(min_line, max_line, new_code)
-
-    try:
-        new_module = wrapper.visit(replacer)
-
-        # If the replacer didn't match, return new_code with leading comments preserved
-        if not replacer.replaced:
-            lines = original_source.split("\n")
-            comment_lines = []
-            for line in lines:
-                stripped = line.strip()
-                if stripped.startswith("#") or stripped == "":
-                    comment_lines.append(line)
-                else:
-                    break
-            prefix = "\n".join(comment_lines)
-            if prefix:
-                return prefix + "\n" + new_code
-            return new_code
-
-        return new_module.code
-    except Exception:
-        # Fallback: preserve leading comments + new code
-        lines = original_source.split("\n")
-        comment_lines = []
-        for line in lines:
-            stripped = line.strip()
-            if stripped.startswith("#") or stripped == "":
-                comment_lines.append(line)
-            else:
-                break
-        prefix = "\n".join(comment_lines)
-        if prefix:
-            return prefix + "\n" + new_code
-        return new_code
+    # When the LLM was instructed to return the complete file, the new_code
+    # is the full rewritten source.  Return it directly.
+    #
+    # The original apply_transform spec called for libcst-based statement
+    # replacement.  That approach works when the LLM returns only the changed
+    # statements.  Our prompt asks for the *complete* rewritten file, so
+    # splicing is not needed and would produce duplicate content.
+    return new_code
