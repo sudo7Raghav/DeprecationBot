@@ -88,9 +88,12 @@ def _print_detections_table(
             "⚠️  unresolved",
         )
 
-    console.print(table)
-    console.print(f"Confirmed: {len(confirmed)} | Rejected: {len(rejected)}"
-                  f" | Unresolved: {len(unresolved)}")
+    parts = [f"{len(confirmed)} call{'s' if len(confirmed) != 1 else ''} found"]
+    if rejected:
+        parts.append(f"{len(rejected)} rejected")
+    if unresolved:
+        parts.append(f"{len(unresolved)} unresolved")
+    console.print("  " + " · ".join(parts))
 
 
 def _print_units_table(units) -> None:
