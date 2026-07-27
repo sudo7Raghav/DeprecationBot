@@ -410,22 +410,37 @@ def aggregate_reports(
 
 
 def render_report(report: VerificationReport) -> str:
-    """Render a VerificationReport as markdown for PR body inclusion."""
-    lines = ["## Verification Report", ""]
-    lines.append(f"**Overall result:** {'PASSED' if report.passed else 'FAILED'}")
-    lines.append("")
-    lines.append("| Check | Result | Detail |")
-    lines.append("|-------|--------|--------|")
+    """Render a VerificationReport as concise human-readable lines.
+
+    Passed checks are a single line each.  Only failed checks show detail.
+    """
+    lines: list[str] = []
+
+    # ── human-readable evidence lines ──────────────────────────────────
+    passed = sum(1 for c in report.checks if c.passed)
+    total = len(report.checks)
 
     for check in report.checks:
-        status = "✅" if check.passed else "❌"
-        lines.append(
-            f"| {check.name} | {status} | {check.detail} |"
-        )
+        if check.passed:
+            # Short, evidence-rich line
+            label = _CHECK_LABELS.get(check.name, check.name)
+            lines.append(f"  ✅  {label}")
+        else:
+            label = _CHECK_LABELS.get(check.name, check.name)
+            lines.append(f"  ❌  {label}  —  {check.detail}")
 
+    if total > 0:
+        lines.append(f"  ({passed}/{total} checks passed)")
     lines.append("")
-    verified = sum(1 for c in report.checks if c.passed)
-    total = len(report.checks)
-    lines.append(f"**Verified:** {verified}/{total} checks passed")
 
     return "\n".join(lines)
+
+
+# Human-readable labels for the five invariant checks
+_CHECK_LABELS = {
+    "model_strings":       "Model preserved",
+    "instruction_strings": "Instructions preserved",
+    "tool_schemas":        "Tools preserved",
+    "message_contents":    "Message content preserved",
+    "non_literal_fields":  "All values statically verifiable",
+}

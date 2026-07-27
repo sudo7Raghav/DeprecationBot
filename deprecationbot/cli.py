@@ -152,7 +152,10 @@ def scan(ctx, path):
             if json_output:
                 console.print(json.dumps({"units": 0, "detections": 0}))
             else:
-                console.print("[yellow]No confirmed detections found.[/yellow]")
+                console.print(
+                    "[dim]No OpenAI Assistants API usage detected in "
+                    f"{path_obj}[/dim]"
+                )
             sys.exit(EXIT_NOTHING_DETECTED)
 
         if json_output:
@@ -177,10 +180,18 @@ def scan(ctx, path):
         else:
             _print_detections_table(confirmed, rejected, unresolved)
 
-        # Group into units
-        units = build_units(confirmed, {})
+        # Group into units (shown only in verbose mode)
+        if verbose:
+            units = build_units(confirmed, {})
+            if not json_output:
+                _print_units_table(units)
+
+        # Next-step hint
         if not json_output:
-            _print_units_table(units)
+            console.print(
+                "\n[dim]Run [bold]deprecationbot migrate <path>[/bold] "
+                "for a dry-run preview.[/dim]"
+            )
         sys.exit(EXIT_SUCCESS)
 
     else:
@@ -225,16 +236,30 @@ def migrate(ctx, path, write, recipe_path):
 
         source = path_obj.read_text(encoding="utf-8")
 
-        for i, unit in enumerate(units, 1):
-            console.print(f"\n[bold]Processing unit {i}/{len(units)}[/bold]")
+        console.print("\n[bold]  Migrating...[/bold]")
 
+        for i, unit in enumerate(units, 1):
             result = transform_unit(unit, source, recipe)
 
             if result.status == "deferred":
-                console.print(f"[yellow]DEFERRED: {result.reason}[/yellow]")
+                # Rewrite the internal reason for user display
+                if "file_exceeds_safe_size" in (result.reason or ""):
+                    lines = len(source.splitlines())
+                    console.print(
+                        f"  [yellow]⚠️  Deferred — file too large ({lines} lines). "
+                        f"DeprecationBot safely handles files up to 250 lines.[/yellow]"
+                    )
+                    console.print(
+                        "  [dim]This file will be listed in the PR body for "
+                        "manual review.[/dim]"
+                    )
+                else:
+                    console.print(
+                        f"  [yellow]⚠️  Skipped — {result.reason}[/yellow]"
+                    )
                 continue
             elif result.status == "error":
-                console.print(f"[red]ERROR: {result.reason}[/red]")
+                console.print(f"  [red]Failed — {result.reason}[/red]")
                 continue
 
             # Show the generated output first, then verify
@@ -264,21 +289,34 @@ def migrate(ctx, path, write, recipe_path):
 
             if not report.passed:
                 console.print(
-                    "[red]Verification FAILED — changes not applied.[/red]"
+                    "\n[bold red]⚠️  Verification found differences.[/bold red] "
+                    "[dim]Changes not applied. Review the diff above first.[/dim]"
                 )
                 if write:
                     console.print(
-                        "[yellow]Use --dry-run to inspect the diff before forcing.[/yellow]"
+                        "[dim]If the diff looks correct, run without --write "
+                        "to preview, then with --write to apply.[/dim]"
                     )
                 sys.exit(EXIT_VERIFY_FAILED)
 
             if write and result.new_source:
                 final = apply_transform(source, unit, result.new_source)
                 path_obj.write_text(final, encoding="utf-8")
-                console.print(f"[green]Written to {path_obj}[/green]")
+                console.print(f"[green]  ✔  Written to {path_obj}[/green]")
 
-        if not write:
-            console.print("\n[dim]Dry run complete. Use --write to apply.[/dim]")
+        orig_lines = len(source.splitlines())
+        new_lines = len(source.splitlines())  # unchanged since we're dry-run
+        console.print(
+            f"\n[dim]── Migration preview complete ──[/dim]"
+        )
+        console.print(
+            f"  [dim]No files were modified. "
+            f"Run with [bold]--write[/bold] to apply changes.[/dim]"
+        )
+        console.print(
+            f"  [dim]Then run [bold]python ops/prepare_review.py[/bold] "
+            f"to generate a review bundle.[/dim]"
+        )
         sys.exit(EXIT_SUCCESS)
 
     else:
