@@ -67,3 +67,57 @@ r = client.responses.create(model=M, instructions="x")
 '''
     inv = extract_invariants(src)
     assert any("model" in f for f in list(inv.non_literal_fields))
+
+
+# ---------------------------------------------------------------------------
+# Regression: input= list-of-dicts extraction (both API shapes)
+# ---------------------------------------------------------------------------
+
+OLD_MSG = '''
+from openai import OpenAI
+client = OpenAI()
+client.beta.threads.messages.create(
+    thread_id=thread.id,
+    role="user",
+    content="Solve 3x + 11 = 14",
+)
+'''
+
+NEW_INPUT = '''
+from openai import OpenAI
+client = OpenAI()
+response = client.responses.create(
+    model="gpt-4o",
+    instructions="Be concise.",
+    tools=[{"type": "code_interpreter"}],
+    input=[{"role": "user", "content": "Solve 3x + 11 = 14"}],
+)
+'''
+
+
+def test_legacy_message_content_extracted():
+    inv = extract_invariants(OLD_MSG)
+    assert inv.message_contents == ["Solve 3x + 11 = 14"]
+
+
+def test_responses_input_content_extracted():
+    inv = extract_invariants(NEW_INPUT)
+    assert inv.message_contents == ["Solve 3x + 11 = 14"]
+
+
+def test_both_shapes_normalize_equivalently():
+    old = extract_invariants(OLD_MSG)
+    new = extract_invariants(NEW_INPUT)
+    assert old.message_contents == new.message_contents
+
+
+def test_comparison_passes_when_contents_equivalent():
+    """message_contents check must pass when strings are equivalent across shapes."""
+    old = extract_invariants(OLD_MSG)
+    new = extract_invariants(NEW_INPUT)
+    rep = compare_invariants(old, new)
+    msg_check = [c for c in rep.checks if c.name == "message_contents"]
+    assert len(msg_check) > 0
+    assert msg_check[0].passed, (
+        f"message_contents should match but got: {msg_check[0].detail}"
+    )

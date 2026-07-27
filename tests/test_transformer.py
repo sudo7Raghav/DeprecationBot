@@ -51,6 +51,53 @@ def test_transform_strips_markdown_fences():
     assert "```" not in res.new_source
 
 
+def test_small_file_not_deferred():
+    """Files ≤ 250 lines proceed normally."""
+    from deprecationbot.grapher import MigrationUnit
+    from deprecationbot.detector import Detection
+    from deprecationbot.transformer import load_recipe
+
+    fake = MagicMock()
+    fake.messages.create.return_value.content = [
+        MagicMock(text="x = 1")
+    ]
+    unit = MigrationUnit(
+        detections=[Detection(file_path="t.py", line=1, column=0,
+                    dotted_path="c.b.a", root_name="c", method="a",
+                    surface="assistants")],
+        file_paths={"t.py"},
+    )
+    r = load_recipe("recipes/assistants_to_responses.yaml")
+    # Build a source under the threshold
+    src = "\n".join(["# line " + str(i) for i in range(100)])
+    res = transform_unit(unit, src, r, fake)
+    # Should NOT be deferred for size
+    assert res.status != "deferred" or (
+        "file_exceeds_safe_size" not in (res.reason or "")
+    )
+
+
+def test_large_file_is_deferred():
+    """Files > 250 lines are deferred with explanation."""
+    from deprecationbot.grapher import MigrationUnit
+    from deprecationbot.detector import Detection
+    from deprecationbot.transformer import load_recipe
+
+    unit = MigrationUnit(
+        detections=[Detection(file_path="t.py", line=1, column=0,
+                    dotted_path="c.b.a", root_name="c", method="a",
+                    surface="assistants")],
+        file_paths={"t.py"},
+    )
+    r = load_recipe("recipes/assistants_to_responses.yaml")
+    # Build source exceeding threshold
+    src = "\n".join(["# line " + str(i) for i in range(260)])
+    res = transform_unit(unit, src, r, None)
+    assert res.status == "deferred"
+    assert "file_exceeds_safe_size_for_whole_file_transform" in (res.reason or "")
+    assert res.new_source is None
+
+
 def test_apply_transform_returns_new_code_directly():
     """When the LLM returns a complete file, apply_transform returns it directly."""
     src = "# keep me\nfrom openai import OpenAI\nclient = OpenAI()\nx = 1\n"

@@ -1,0 +1,7058 @@
+[
+  {
+    "full_name": "IncomeStreamSurfer/chatgptassistantautoblogger",
+    "url": "https://github.com/IncomeStreamSurfer/chatgptassistantautoblogger",
+    "fetched_at": "2026-07-26T11:46:30.456127+00:00",
+    "core": {
+      "stargazer_count": 460,
+      "pushed_at": "2024-02-29T11:24:46Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "This autoblogger uses the GPT assistant's API to autoblog on ecommerce websites",
+      "license": null,
+      "owner_login": "IncomeStreamSurfer"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "yeyu2/Youtube_demos",
+    "url": "https://github.com/yeyu2/Youtube_demos",
+    "fetched_at": "2026-07-26T11:46:30.995168+00:00",
+    "core": {
+      "stargazer_count": 384,
+      "pushed_at": "2026-06-15T11:13:07Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Jupyter Notebook",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "All the demos in my Youtube Channel: Yeyu Lab",
+      "license": null,
+      "owner_login": "yeyu2"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "yoheinakajima/GPTvsGPT",
+    "url": "https://github.com/yoheinakajima/GPTvsGPT",
+    "fetched_at": "2026-07-26T11:46:31.575894+00:00",
+    "core": {
+      "stargazer_count": 206,
+      "pushed_at": "2023-11-07T06:39:17Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "A playful script to get two AI assistants to converse using OpenAI Assistants API",
+      "license": null,
+      "owner_login": "yoheinakajima"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "ryo-ma/gpt-assistants-api-ui",
+    "url": "https://github.com/ryo-ma/gpt-assistants-api-ui",
+    "fetched_at": "2026-07-26T11:46:32.095753+00:00",
+    "core": {
+      "stargazer_count": 248,
+      "pushed_at": "2025-06-12T13:55:49Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "💬 OpenAI Assistants API chat UI  🛠️ It works easily by setting the ASSISTANT ID  📁 Supports file upload and file download 🏃 Supports Streaming API 🪟 Support to Azure OpenAI",
+      "license": null,
+      "owner_login": "ryo-ma"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "gabrielchua/DAVE",
+    "url": "https://github.com/gabrielchua/DAVE",
+    "fetched_at": "2026-07-26T11:46:32.672471+00:00",
+    "core": {
+      "stargazer_count": 67,
+      "pushed_at": "2024-05-27T06:52:37Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Streamlit app implementation of OpenAI Assistants API (with Code Interpreter) ",
+      "license": null,
+      "owner_login": "gabrielchua"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "bin123apple/MACM",
+    "url": "https://github.com/bin123apple/MACM",
+    "fetched_at": "2026-07-26T11:46:33.210389+00:00",
+    "core": {
+      "stargazer_count": 94,
+      "pushed_at": "2024-07-24T04:07:19Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "[NeurIPS 2024] MACM: Utilizing a Multi-Agent System for Condition Mining in Solving Complex Mathematical Problems",
+      "license": null,
+      "owner_login": "bin123apple"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "joseph-crowley/tool-creator",
+    "url": "https://github.com/joseph-crowley/tool-creator",
+    "fetched_at": "2026-07-26T11:46:33.733563+00:00",
+    "core": {
+      "stargazer_count": 20,
+      "pushed_at": "2023-11-14T08:33:44Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "make tools and assistants to use them",
+      "license": null,
+      "owner_login": "joseph-crowley"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "pierreia/quantGPT",
+    "url": "https://github.com/pierreia/quantGPT",
+    "fetched_at": "2026-07-26T11:46:34.312768+00:00",
+    "core": {
+      "stargazer_count": 23,
+      "pushed_at": "2024-04-15T12:58:59Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "QuantGPT: let chatGPT implements and backtest crypto trading strategy",
+      "license": null,
+      "owner_login": "pierreia"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Concept-Bytes/ai_plant",
+    "url": "https://github.com/Concept-Bytes/ai_plant",
+    "fetched_at": "2026-07-26T11:46:34.924168+00:00",
+    "core": {
+      "stargazer_count": 12,
+      "pushed_at": "2024-05-24T15:20:37Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Chat GPT based model for integrating with the adafruit stemma sensor",
+      "license": null,
+      "owner_login": "Concept-Bytes"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Zhao-Group/closed-loop",
+    "url": "https://github.com/Zhao-Group/closed-loop",
+    "fetched_at": "2026-07-26T11:46:35.495750+00:00",
+    "core": {
+      "stargazer_count": 15,
+      "pushed_at": "2025-04-17T03:22:42Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "Zhao-Group"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "raestrada/openai-agent",
+    "url": "https://github.com/raestrada/openai-agent",
+    "fetched_at": "2026-07-26T11:46:36.052215+00:00",
+    "core": {
+      "stargazer_count": 6,
+      "pushed_at": "2024-10-08T18:13:43Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "HTML",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "openai-agent is a modular platform for building intelligent agents using the OpenAI API. It features a web interface and CLI for managing agents, with support for dynamic knowledge bases in Markdown. Ideal for automating queries, providing intelligent support, and managing project documentation, all integrated with OpenAI’s language models.",
+      "license": null,
+      "owner_login": "raestrada"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "BenderScript/pytutor",
+    "url": "https://github.com/BenderScript/pytutor",
+    "fetched_at": "2026-07-26T11:46:36.601442+00:00",
+    "core": {
+      "stargazer_count": 8,
+      "pushed_at": "2024-01-11T01:19:22Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Python Tutor using OpenAI's new Assistant APIs",
+      "license": null,
+      "owner_login": "BenderScript"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "telegram-bot-builders/OpenAI-Assistants-Telegram-Template",
+    "url": "https://github.com/telegram-bot-builders/OpenAI-Assistants-Telegram-Template",
+    "fetched_at": "2026-07-26T11:46:37.168674+00:00",
+    "core": {
+      "stargazer_count": 6,
+      "pushed_at": "2024-08-16T20:53:36Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Template for creating OpenAI Assistants Inside of Telegram",
+      "license": null,
+      "owner_login": "telegram-bot-builders"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Scienta/cvbot",
+    "url": "https://github.com/Scienta/cvbot",
+    "fetched_at": "2026-07-26T11:46:37.720681+00:00",
+    "core": {
+      "stargazer_count": 2,
+      "pushed_at": "2024-04-18T17:10:37Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "An OpenAI assistant with CvPartner functions",
+      "license": null,
+      "owner_login": "Scienta"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "yjg30737/pyqt-assistant-v2-example",
+    "url": "https://github.com/yjg30737/pyqt-assistant-v2-example",
+    "fetched_at": "2026-07-26T11:46:38.253066+00:00",
+    "core": {
+      "stargazer_count": 3,
+      "pushed_at": "2024-06-23T07:40:35Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "OpenAI Assistant V2 Manager created with PyQt (focused on File Search functionality)",
+      "license": null,
+      "owner_login": "yjg30737"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "abelsan/bot",
+    "url": "https://github.com/abelsan/bot",
+    "fetched_at": "2026-07-26T11:46:38.965332+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2024-08-15T20:01:20Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Discord bot",
+      "license": null,
+      "owner_login": "abelsan"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "simonw/scrape-openai-code-interpreter",
+    "url": "https://github.com/simonw/scrape-openai-code-interpreter",
+    "fetched_at": "2026-07-26T11:46:39.487376+00:00",
+    "core": {
+      "stargazer_count": 71,
+      "pushed_at": "2025-04-12T15:54:53Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Scrape details about Code Interpreter to track any changes",
+      "license": null,
+      "owner_login": "simonw"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "CSUDonar/DesignToCode",
+    "url": "https://github.com/CSUDonar/DesignToCode",
+    "fetched_at": "2026-07-26T11:46:40.033329+00:00",
+    "core": {
+      "stargazer_count": 3,
+      "pushed_at": "2024-06-11T11:06:30Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "CSUDonar"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "wiskojo/thread-gpt",
+    "url": "https://github.com/wiskojo/thread-gpt",
+    "fetched_at": "2026-07-26T11:46:40.603359+00:00",
+    "core": {
+      "stargazer_count": 10,
+      "pushed_at": "2023-11-25T08:21:46Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Effortless transform academic papers into concise, easy-to-understand threads 🧵✨📄",
+      "license": null,
+      "owner_login": "wiskojo"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "xpqz/semla",
+    "url": "https://github.com/xpqz/semla",
+    "fetched_at": "2026-07-26T11:46:41.151813+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2026-01-27T15:55:30Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "xpqz"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "wnordmann/dnd-monster-openai-assistant",
+    "url": "https://github.com/wnordmann/dnd-monster-openai-assistant",
+    "fetched_at": "2026-07-26T11:46:42.103965+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-04-26T00:18:38Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "wnordmann"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "bravuralion/TD2-Guru",
+    "url": "https://github.com/bravuralion/TD2-Guru",
+    "fetched_at": "2026-07-26T11:46:42.662412+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-08-08T10:23:38Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "TD2 ChatGPT Bot",
+      "license": null,
+      "owner_login": "bravuralion"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "DAPCoder/AI_Assistant_App_With_Thread_Claude_3_5_Sonnet",
+    "url": "https://github.com/DAPCoder/AI_Assistant_App_With_Thread_Claude_3_5_Sonnet",
+    "fetched_at": "2026-07-26T11:46:43.218384+00:00",
+    "core": {
+      "stargazer_count": 2,
+      "pushed_at": "2024-07-23T21:01:53Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Build an AI Assistant Application with Memory using thread assistant capability of OPENAI to store user thread to build and deploy an AI agent Application will have a login feature, an assistant , a database, a backend and frontend A user is able to store their username, password and threadID in a database, and retrieve the threadID ",
+      "license": null,
+      "owner_login": "DAPCoder"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "pauldatta/gh-copilot-demo",
+    "url": "https://github.com/pauldatta/gh-copilot-demo",
+    "fetched_at": "2026-07-26T11:46:43.776103+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-04-11T02:57:29Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "GitHub Copilot Demo Repo",
+      "license": null,
+      "owner_login": "pauldatta"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "hudahoeda/revou-ai-coach",
+    "url": "https://github.com/hudahoeda/revou-ai-coach",
+    "fetched_at": "2026-07-26T11:46:44.334730+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2025-03-12T07:16:51Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "hudahoeda"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Banderson03/ChessTutor",
+    "url": "https://github.com/Banderson03/ChessTutor",
+    "fetched_at": "2026-07-26T11:46:44.868270+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2024-01-27T22:53:48Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Chess sandbox application meant to tutor new players through the power of Generative AI",
+      "license": null,
+      "owner_login": "Banderson03"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "locxn/VTHack12",
+    "url": "https://github.com/locxn/VTHack12",
+    "fetched_at": "2026-07-26T11:46:45.443831+00:00",
+    "core": {
+      "stargazer_count": 2,
+      "pushed_at": "2024-09-15T11:55:59Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "JavaScript",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Loc, Justin, Alan, Alyssa",
+      "license": null,
+      "owner_login": "locxn"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "wu-semsys/llm-ontology-qualification-test",
+    "url": "https://github.com/wu-semsys/llm-ontology-qualification-test",
+    "fetched_at": "2026-07-26T11:46:45.994534+00:00",
+    "core": {
+      "stargazer_count": 2,
+      "pushed_at": "2024-09-23T08:04:44Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "This project is designed to process and evaluate ontology validation using various Language Model (LLM) APIs.",
+      "license": null,
+      "owner_login": "wu-semsys"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Alexey3250/Concierge-Chatbot",
+    "url": "https://github.com/Alexey3250/Concierge-Chatbot",
+    "fetched_at": "2026-07-26T11:46:46.554077+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2023-12-03T19:33:50Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "JavaScript",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "Alexey3250"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "lucaspiresfernandes/ada-ai",
+    "url": "https://github.com/lucaspiresfernandes/ada-ai",
+    "fetched_at": "2026-07-26T11:46:47.076339+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-12-26T11:22:45Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "lucaspiresfernandes"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "TomaLZH/Cyber-Trust-Mark-Chatbot",
+    "url": "https://github.com/TomaLZH/Cyber-Trust-Mark-Chatbot",
+    "fetched_at": "2026-07-26T11:46:47.675303+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-04-30T03:46:02Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "TomaLZH"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "edwardayoub/MA_papers",
+    "url": "https://github.com/edwardayoub/MA_papers",
+    "fetched_at": "2026-07-26T11:46:48.270501+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-05-24T04:51:45Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "edwardayoub"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Chrisyk/AI-Assistant",
+    "url": "https://github.com/Chrisyk/AI-Assistant",
+    "fetched_at": "2026-07-26T11:46:48.845505+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2023-12-27T11:15:25Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "A virtual assistant that can help users learn languages utilizing voice detection",
+      "license": null,
+      "owner_login": "Chrisyk"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "vaishnav0718/intern-codes",
+    "url": "https://github.com/vaishnav0718/intern-codes",
+    "fetched_at": "2026-07-26T11:46:49.453328+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-06-04T10:02:52Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "vaishnav0718"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "flowgeniusmz/almyai-clientrelations",
+    "url": "https://github.com/flowgeniusmz/almyai-clientrelations",
+    "fetched_at": "2026-07-26T11:46:50.026998+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-01-11T23:10:09Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "flowgeniusmz"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "ayaankhan28/Chatgpt-Bot",
+    "url": "https://github.com/ayaankhan28/Chatgpt-Bot",
+    "fetched_at": "2026-07-26T11:46:50.557308+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2023-12-03T16:26:57Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "ayaankhan28"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "bladealex9848/ProcesAI_CGP",
+    "url": "https://github.com/bladealex9848/ProcesAI_CGP",
+    "fetched_at": "2026-07-26T11:46:51.088477+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-04-10T14:14:59Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "ProcesAI CGP es una aplicación web desarrollada con Streamlit y la API de OpenAI, diseñada para proporcionar información y responder consultas relacionadas con el Código General del Proceso y la Teoría General del Proceso en Colombia. Esta herramienta es ideal para profesionales y estudiantes del derecho procesal colombiano.",
+      "license": null,
+      "owner_login": "bladealex9848"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "jlegange145299/AIassistant",
+    "url": "https://github.com/jlegange145299/AIassistant",
+    "fetched_at": "2026-07-26T11:46:51.729541+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-03-31T04:53:38Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Friendly assistant that gives information on insurance products",
+      "license": null,
+      "owner_login": "jlegange145299"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "qhawkins/EmploymentSwarm",
+    "url": "https://github.com/qhawkins/EmploymentSwarm",
+    "fetched_at": "2026-07-26T11:46:52.284760+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2024-04-16T00:51:02Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "qhawkins"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "aignise/anthill-backend",
+    "url": "https://github.com/aignise/anthill-backend",
+    "fetched_at": "2026-07-26T11:46:52.847649+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-04-15T05:22:26Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "aignise"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "flowgeniusmz/flowgenius_wrestleai_vold",
+    "url": "https://github.com/flowgeniusmz/flowgenius_wrestleai_vold",
+    "fetched_at": "2026-07-26T11:46:53.390445+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-05-18T11:10:52Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "flowgeniusmz"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "offcial17/SustainEarth",
+    "url": "https://github.com/offcial17/SustainEarth",
+    "fetched_at": "2026-07-26T11:46:53.919451+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-01-09T18:08:40Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "This is the Github Repo of the Team SustainEarth for the AI EarthHack Compeition",
+      "license": null,
+      "owner_login": "offcial17"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "TBB1021/LunaAI-V1",
+    "url": "https://github.com/TBB1021/LunaAI-V1",
+    "fetched_at": "2026-07-26T11:46:54.463079+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-08-02T19:11:55Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "TBB1021"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "nikhilreddypolepally/chatbot-recommendation-systems",
+    "url": "https://github.com/nikhilreddypolepally/chatbot-recommendation-systems",
+    "fetched_at": "2026-07-26T11:46:55.034110+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-12-05T00:37:00Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Chatbot application powered by OpenAI, Streamlit",
+      "license": null,
+      "owner_login": "nikhilreddypolepally"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "andyfoundi/aiupgrader",
+    "url": "https://github.com/andyfoundi/aiupgrader",
+    "fetched_at": "2026-07-26T11:46:55.565101+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2024-03-19T01:47:35Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "andyfoundi"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "dirnberg/aictrl",
+    "url": "https://github.com/dirnberg/aictrl",
+    "fetched_at": "2026-07-26T11:46:56.077234+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-08-26T01:40:48Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "AI Control and Orchestration Toolkit - aictrl is a versatile Python tool designed to streamline the management and automation of AI-driven workflows. It allows you to define, customize, and execute AI prompts efficiently, leveraging the power of OpenAI’s models to generate structured outputs, manage tasks, and estimate costs.",
+      "license": null,
+      "owner_login": "dirnberg"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "jlegange145299/CSM",
+    "url": "https://github.com/jlegange145299/CSM",
+    "fetched_at": "2026-07-26T11:46:56.765332+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-07-19T17:52:27Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "jlegange145299"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "aqeel-spec/Learning-Streamlit-UI",
+    "url": "https://github.com/aqeel-spec/Learning-Streamlit-UI",
+    "fetched_at": "2026-07-26T11:46:57.304568+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2023-12-28T13:30:34Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Making some projects using streamlit. A shortcut way to develop fast applications.",
+      "license": null,
+      "owner_login": "aqeel-spec"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "sjk0503/chatAPP",
+    "url": "https://github.com/sjk0503/chatAPP",
+    "fetched_at": "2026-07-26T11:46:57.852137+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-09-10T12:37:23Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "sjk0503"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "devanshdalal/ai-browser-agent",
+    "url": "https://github.com/devanshdalal/ai-browser-agent",
+    "fetched_at": "2026-07-26T11:46:58.473585+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2024-09-01T12:25:31Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "Openai powered server used in navigating web using webpage screenshots",
+      "license": null,
+      "owner_login": "devanshdalal"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "RiteshPatil18/Data-Talk--Document-Reading-",
+    "url": "https://github.com/RiteshPatil18/Data-Talk--Document-Reading-",
+    "fetched_at": "2026-07-26T11:46:59.029240+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-07-31T09:10:11Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "RiteshPatil18"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "flowgeniusmz/FlowGenius-Deans-Assistant",
+    "url": "https://github.com/flowgeniusmz/FlowGenius-Deans-Assistant",
+    "fetched_at": "2026-07-26T11:46:59.724176+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-02-27T03:01:07Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "flowgeniusmz"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "senki20/DiscordBotGPT",
+    "url": "https://github.com/senki20/DiscordBotGPT",
+    "fetched_at": "2026-07-26T11:47:00.270575+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-02-05T14:38:05Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "senki20"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "abhikatoldtrafford/therapy_bot",
+    "url": "https://github.com/abhikatoldtrafford/therapy_bot",
+    "fetched_at": "2026-07-26T11:47:00.926911+00:00",
+    "core": {
+      "stargazer_count": 2,
+      "pushed_at": "2025-09-26T02:21:57Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "abhikatoldtrafford"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "aliwalii/Recommender-Bot",
+    "url": "https://github.com/aliwalii/Recommender-Bot",
+    "fetched_at": "2026-07-26T11:47:01.476497+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-09-19T02:28:11Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "aliwalii"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Tommy-Moran/TommyMoran.com",
+    "url": "https://github.com/Tommy-Moran/TommyMoran.com",
+    "fetched_at": "2026-07-26T11:47:02.014295+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2026-07-02T01:20:13Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "HTML",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "TommyMoran.com",
+      "license": null,
+      "owner_login": "Tommy-Moran"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "LLM-Test-Framework/LLM-Test-Framework",
+    "url": "https://github.com/LLM-Test-Framework/LLM-Test-Framework",
+    "fetched_at": "2026-07-26T11:47:02.549112+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-07-17T19:39:51Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "LLM-Test-Framework"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "francost15/back_uvp",
+    "url": "https://github.com/francost15/back_uvp",
+    "fetched_at": "2026-07-26T11:47:03.357569+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-06-16T07:39:08Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "francost15"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "ronfromhp/LLM-chat-suite",
+    "url": "https://github.com/ronfromhp/LLM-chat-suite",
+    "fetched_at": "2026-07-26T11:47:03.906181+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-03-20T17:20:03Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Jupyter Notebook",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "ronfromhp"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "khoa2181/Retail-Quant-AI",
+    "url": "https://github.com/khoa2181/Retail-Quant-AI",
+    "fetched_at": "2026-07-26T11:47:04.468151+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-04-09T02:12:57Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "khoa2181"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "maggiezhangdata/gender_chatbot_prod_rec",
+    "url": "https://github.com/maggiezhangdata/gender_chatbot_prod_rec",
+    "fetched_at": "2026-07-26T11:47:05.042741+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-12-01T23:59:08Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "maggiezhangdata"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "weizil2/chatbot",
+    "url": "https://github.com/weizil2/chatbot",
+    "fetched_at": "2026-07-26T11:47:05.600368+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-02-19T22:55:51Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "weizil2"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "PatelYagna/LLM_Hack-A-Roo_2024",
+    "url": "https://github.com/PatelYagna/LLM_Hack-A-Roo_2024",
+    "fetched_at": "2026-07-26T11:47:06.150617+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-04-18T05:50:06Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "PatelYagna"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "gamer00801/File",
+    "url": "https://github.com/gamer00801/File",
+    "fetched_at": "2026-07-26T11:47:06.697023+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-04-16T06:42:29Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "gamer00801"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "akapahi/convivial-commons-chatgpt",
+    "url": "https://github.com/akapahi/convivial-commons-chatgpt",
+    "fetched_at": "2026-07-26T11:47:07.186688+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-10-07T11:08:11Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "akapahi"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "hadeedkhan1/mathwise_backend",
+    "url": "https://github.com/hadeedkhan1/mathwise_backend",
+    "fetched_at": "2026-07-26T11:47:07.744321+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-06-12T01:29:18Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "AI powered math and physics tutor based off of the Austin ISD High School course curriculum. Trained using consented teachers' curriculum and sponsored by Mathnasium USA",
+      "license": null,
+      "owner_login": "hadeedkhan1"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "tesYolan/simple_api_test",
+    "url": "https://github.com/tesYolan/simple_api_test",
+    "fetched_at": "2026-07-26T11:47:08.328556+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-05-29T09:35:11Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "tesYolan"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "cyohan21/ai-call-handler",
+    "url": "https://github.com/cyohan21/ai-call-handler",
+    "fetched_at": "2026-07-26T11:47:08.850996+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-09-03T01:24:37Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "cyohan21"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "teoteo123/Fake-Estate",
+    "url": "https://github.com/teoteo123/Fake-Estate",
+    "fetched_at": "2026-07-26T11:47:09.381789+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2024-01-09T22:15:06Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Jupyter Notebook",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "AI Real Estate lead generation",
+      "license": null,
+      "owner_login": "teoteo123"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "stepanogil/hr-data-analysis-bot",
+    "url": "https://github.com/stepanogil/hr-data-analysis-bot",
+    "fetched_at": "2026-07-26T11:47:09.922127+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2024-08-13T07:41:23Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Jupyter Notebook",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "stepanogil"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Hansuwood/backend",
+    "url": "https://github.com/Hansuwood/backend",
+    "fetched_at": "2026-07-26T11:47:10.588057+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-08-23T10:51:55Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "Hansuwood"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "maggiezhangdata/gendered-chatbot",
+    "url": "https://github.com/maggiezhangdata/gendered-chatbot",
+    "fetched_at": "2026-07-26T11:47:11.113666+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2023-12-21T03:51:37Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "maggiezhangdata"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Shinyinight/openai-assistants-ui",
+    "url": "https://github.com/Shinyinight/openai-assistants-ui",
+    "fetched_at": "2026-07-26T11:47:11.692751+00:00",
+    "core": {
+      "stargazer_count": 3,
+      "pushed_at": "2024-07-19T17:50:15Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "Shinyinight"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "ZacRC/gwrehtgwrth",
+    "url": "https://github.com/ZacRC/gwrehtgwrth",
+    "fetched_at": "2026-07-26T11:47:12.233018+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-09-01T15:41:19Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "JavaScript",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "ZacRC"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "priya-dwivedi/exec_data_chatbot",
+    "url": "https://github.com/priya-dwivedi/exec_data_chatbot",
+    "fetched_at": "2026-07-26T11:47:12.770881+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2024-01-19T17:10:34Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "priya-dwivedi"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "joaompessoa/fast_api_llm_backend",
+    "url": "https://github.com/joaompessoa/fast_api_llm_backend",
+    "fetched_at": "2026-07-26T11:47:13.295791+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-03-26T16:52:33Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "joaompessoa"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "brandybrawler/server",
+    "url": "https://github.com/brandybrawler/server",
+    "fetched_at": "2026-07-26T11:47:13.888295+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-09-25T07:11:27Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "brandybrawler"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "nk-46/us-number-order",
+    "url": "https://github.com/nk-46/us-number-order",
+    "fetched_at": "2026-07-26T11:47:14.427248+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-09-08T13:49:06Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Virtual number order Automaton for US and Canada",
+      "license": null,
+      "owner_login": "nk-46"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "EpicRed1000/baileys_presentation",
+    "url": "https://github.com/EpicRed1000/baileys_presentation",
+    "fetched_at": "2026-07-26T11:47:14.971980+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-12-17T02:05:01Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "EpicRed1000"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "James-Pinder-1/Omnipotent",
+    "url": "https://github.com/James-Pinder-1/Omnipotent",
+    "fetched_at": "2026-07-26T11:47:15.508240+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2024-06-26T06:23:53Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "More than a chatbot, what if tried to make a bot as human as possible?",
+      "license": null,
+      "owner_login": "James-Pinder-1"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Shamil2017/GitScriptEfqm",
+    "url": "https://github.com/Shamil2017/GitScriptEfqm",
+    "fetched_at": "2026-07-26T11:47:16.027771+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-01-22T13:29:59Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Jupyter Notebook",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "Shamil2017"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "bladealex9848/ColDisBot",
+    "url": "https://github.com/bladealex9848/ColDisBot",
+    "fetched_at": "2026-07-26T11:47:16.576552+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-04-09T12:01:00Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "ColDisBot es una herramienta de inteligencia artificial diseñada para proporcionar información precisa y actualizada sobre el régimen disciplinario en Colombia. Utilizando la potencia de la API de OpenAI, este asistente ofrece respuestas fundamentadas en la legislación vigente, incluyendo la Ley 734 de 2002, la Ley 1952 de 2019, la Ley 2094 de 2021",
+      "license": null,
+      "owner_login": "bladealex9848"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "blairjdaniel/yoda-AI_assistant",
+    "url": "https://github.com/blairjdaniel/yoda-AI_assistant",
+    "fetched_at": "2026-07-26T11:47:17.150178+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2023-12-20T04:57:45Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "blairjdaniel"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "danielrsenna/kuatan-ai-streamlit",
+    "url": "https://github.com/danielrsenna/kuatan-ai-streamlit",
+    "fetched_at": "2026-07-26T11:47:17.661967+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-07-21T14:25:16Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Repositório Descontinuado. Projeto foi reiniciado em https://github.com/danielrsenna/mental-health",
+      "license": null,
+      "owner_login": "danielrsenna"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "px57/dj-chatgpt",
+    "url": "https://github.com/px57/dj-chatgpt",
+    "fetched_at": "2026-07-26T11:47:18.393968+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-07-04T21:08:04Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "px57"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "zsamet/haber-repo",
+    "url": "https://github.com/zsamet/haber-repo",
+    "fetched_at": "2026-07-26T11:47:18.988754+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2024-02-04T08:30:09Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "zsamet"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "SreekanthSubramanian/Music-Player-app",
+    "url": "https://github.com/SreekanthSubramanian/Music-Player-app",
+    "fetched_at": "2026-07-26T11:47:19.536310+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-10-21T12:32:06Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "SreekanthSubramanian"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "jawads12/TourGPT",
+    "url": "https://github.com/jawads12/TourGPT",
+    "fetched_at": "2026-07-26T11:47:20.088580+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-12-18T16:31:41Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "jawads12"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "ayaankhan28/Phoenix",
+    "url": "https://github.com/ayaankhan28/Phoenix",
+    "fetched_at": "2026-07-26T11:47:20.650127+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2023-11-18T09:12:20Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "AI virtual Assisstant",
+      "license": null,
+      "owner_login": "ayaankhan28"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Sebastian77M/RowdyDatathon2024",
+    "url": "https://github.com/Sebastian77M/RowdyDatathon2024",
+    "fetched_at": "2026-07-26T11:47:21.193033+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-10-06T16:25:14Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "Sebastian77M"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "LannonTheCannon/Property-Pulse",
+    "url": "https://github.com/LannonTheCannon/Property-Pulse",
+    "fetched_at": "2026-07-26T11:47:21.693304+00:00",
+    "core": {
+      "stargazer_count": 4,
+      "pushed_at": "2025-04-07T20:24:09Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "AI-powered real estate chatbot (OpenAI Assistant API + Streamlit): natural-language property search with AI-generated SQL. Live demo, 94% query accuracy.",
+      "license": null,
+      "owner_login": "LannonTheCannon"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "AvishakeAdhikary/AI-Job-Assistant-ChatApp",
+    "url": "https://github.com/AvishakeAdhikary/AI-Job-Assistant-ChatApp",
+    "fetched_at": "2026-07-26T11:47:22.266175+00:00",
+    "core": {
+      "stargazer_count": 4,
+      "pushed_at": "2023-11-27T17:01:57Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "AI Job Assistant Chat App: A Flask-based chat application utilizing OpenAI's Assistants API to create custom GPT-4-powered assistants, designed to aid both job seekers and recruiters in a conversational interface.",
+      "license": null,
+      "owner_login": "AvishakeAdhikary"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "concaption/smart-investment-advisor",
+    "url": "https://github.com/concaption/smart-investment-advisor",
+    "fetched_at": "2026-07-26T11:47:22.852309+00:00",
+    "core": {
+      "stargazer_count": 8,
+      "pushed_at": "2023-11-30T12:33:26Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "smart investment advisor cutom gpt",
+      "license": null,
+      "owner_login": "concaption"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "davidscmx/twilio-alta-ai",
+    "url": "https://github.com/davidscmx/twilio-alta-ai",
+    "fetched_at": "2026-07-26T11:47:23.430167+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-10-11T15:26:43Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "davidscmx"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "21Karthik12/Political-Speech-Generator",
+    "url": "https://github.com/21Karthik12/Political-Speech-Generator",
+    "fetched_at": "2026-07-26T11:47:23.952441+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-08-28T03:41:32Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "21Karthik12"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "SCCWRP/sccwrpgpt",
+    "url": "https://github.com/SCCWRP/sccwrpgpt",
+    "fetched_at": "2026-07-26T11:47:24.448884+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-02-28T20:35:00Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "AI assisted SCCWRP database search engine (Using the Chat GPT API)",
+      "license": null,
+      "owner_login": "SCCWRP"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "dimitaryord/vapi-clone",
+    "url": "https://github.com/dimitaryord/vapi-clone",
+    "fetched_at": "2026-07-26T11:47:25.024624+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-01-03T00:53:09Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "This is the remii oficial server",
+      "license": null,
+      "owner_login": "dimitaryord"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "MinorJerry/WebVoyager",
+    "url": "https://github.com/MinorJerry/WebVoyager",
+    "fetched_at": "2026-07-26T11:47:25.577671+00:00",
+    "core": {
+      "stargazer_count": 1110,
+      "pushed_at": "2024-03-04T03:36:39Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Code for \"WebVoyager: WebVoyager: Building an End-to-End Web Agent with Large Multimodal Models\"",
+      "license": null,
+      "owner_login": "MinorJerry"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "pranavgupta2603/OpenAI-Assistants-Template",
+    "url": "https://github.com/pranavgupta2603/OpenAI-Assistants-Template",
+    "fetched_at": "2026-07-26T11:47:26.150895+00:00",
+    "core": {
+      "stargazer_count": 99,
+      "pushed_at": "2023-11-30T09:06:58Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Jupyter Notebook",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Build and deploy AI-driven assistants with our OpenAI Assistants Template. This tutorial provides a hands-on approach to using OpenAI's Assistant API, complete with code modules, interactive Jupyter Notebook examples, and best practices to get you started on creating intelligent conversational agents.",
+      "license": null,
+      "owner_login": "pranavgupta2603"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "unconv/threddy",
+    "url": "https://github.com/unconv/threddy",
+    "fetched_at": "2026-07-26T11:47:26.700096+00:00",
+    "core": {
+      "stargazer_count": 18,
+      "pushed_at": "2023-11-15T05:27:00Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "Flask + HTMX demo of PDF chat with Assistants API",
+      "license": null,
+      "owner_login": "unconv"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "LouisCaixuran/auto_job_find_azure",
+    "url": "https://github.com/LouisCaixuran/auto_job_find_azure",
+    "fetched_at": "2026-07-26T11:47:27.238254+00:00",
+    "core": {
+      "stargazer_count": 43,
+      "pushed_at": "2024-02-03T04:48:28Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "使用azure open ai api自动在boss直聘上投递简历并根据岗位需求和简历生成有竞争力的打招呼语句",
+      "license": null,
+      "owner_login": "LouisCaixuran"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "atharvahude/nav2-vlm",
+    "url": "https://github.com/atharvahude/nav2-vlm",
+    "fetched_at": "2026-07-26T11:47:27.752116+00:00",
+    "core": {
+      "stargazer_count": 11,
+      "pushed_at": "2025-02-22T03:17:21Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Ros2 Nav2 Integration with VLM",
+      "license": null,
+      "owner_login": "atharvahude"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "pdichone/vincibits-study-buddy-knwoledge-retrieval",
+    "url": "https://github.com/pdichone/vincibits-study-buddy-knwoledge-retrieval",
+    "fetched_at": "2026-07-26T11:47:28.285307+00:00",
+    "core": {
+      "stargazer_count": 44,
+      "pushed_at": "2024-11-09T18:55:39Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "pdichone"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "vukrosic/multi-image-gpt-vision-telegram-bot",
+    "url": "https://github.com/vukrosic/multi-image-gpt-vision-telegram-bot",
+    "fetched_at": "2026-07-26T11:47:28.910423+00:00",
+    "core": {
+      "stargazer_count": 4,
+      "pushed_at": "2023-12-01T13:43:10Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Send multiple images to telegram bot that will process it with GPT-4 vision.",
+      "license": null,
+      "owner_login": "vukrosic"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "ujaved/terraform_infrastructure_rag",
+    "url": "https://github.com/ujaved/terraform_infrastructure_rag",
+    "fetched_at": "2026-07-26T11:47:29.463069+00:00",
+    "core": {
+      "stargazer_count": 9,
+      "pushed_at": "2024-01-29T21:40:51Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "ujaved"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Nekkiton/LeadersHack2024",
+    "url": "https://github.com/Nekkiton/LeadersHack2024",
+    "fetched_at": "2026-07-26T11:47:29.996625+00:00",
+    "core": {
+      "stargazer_count": 2,
+      "pushed_at": "2024-06-23T19:28:59Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "TypeScript",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "Nekkiton"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Gen-Verse/Paper2Video",
+    "url": "https://github.com/Gen-Verse/Paper2Video",
+    "fetched_at": "2026-07-26T11:47:30.501374+00:00",
+    "core": {
+      "stargazer_count": 50,
+      "pushed_at": "2025-09-01T08:58:02Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "[ICCV 2025] Preacher: Paper-to-Video Agentic System",
+      "license": null,
+      "owner_login": "Gen-Verse"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "rajikudusadewale/HR-Chatbot",
+    "url": "https://github.com/rajikudusadewale/HR-Chatbot",
+    "fetched_at": "2026-07-26T11:47:31.037767+00:00",
+    "core": {
+      "stargazer_count": 4,
+      "pushed_at": "2025-01-02T23:29:37Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "OpenAI LLM",
+      "license": null,
+      "owner_login": "rajikudusadewale"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "albertgilopez/prompt-engineering",
+    "url": "https://github.com/albertgilopez/prompt-engineering",
+    "fetched_at": "2026-07-26T11:47:31.646759+00:00",
+    "core": {
+      "stargazer_count": 5,
+      "pushed_at": "2024-06-16T09:42:48Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Jupyter Notebook",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Descubre como mejorar los modelos de lenguaje con técnicas de prompt engineering y aprovechar el poder de OpenAI para tareas de procesamiento de lenguaje natural.",
+      "license": null,
+      "owner_login": "albertgilopez"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "mykolwu/llm-tutor",
+    "url": "https://github.com/mykolwu/llm-tutor",
+    "fetched_at": "2026-07-26T11:47:32.253847+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2025-05-17T06:27:11Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "TypeScript",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "mykolwu"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "aryan-errs/edpBackend",
+    "url": "https://github.com/aryan-errs/edpBackend",
+    "fetched_at": "2026-07-26T11:47:32.782647+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-08-28T18:42:40Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "aryan-errs"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "maxcorvalan/back-wealth",
+    "url": "https://github.com/maxcorvalan/back-wealth",
+    "fetched_at": "2026-07-26T11:47:33.364313+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-07-30T16:26:20Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "maxcorvalan"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "katakahas/paper_summary_bot",
+    "url": "https://github.com/katakahas/paper_summary_bot",
+    "fetched_at": "2026-07-26T11:47:33.919427+00:00",
+    "core": {
+      "stargazer_count": 3,
+      "pushed_at": "2024-05-16T08:01:20Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "katakahas"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "NicoTerabyte/HackatonASWattson2024",
+    "url": "https://github.com/NicoTerabyte/HackatonASWattson2024",
+    "fetched_at": "2026-07-26T11:47:34.461954+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2024-04-29T21:12:18Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "The first Hackaton in Europe by AS Wattson",
+      "license": null,
+      "owner_login": "NicoTerabyte"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "zxTomw/HTN2024",
+    "url": "https://github.com/zxTomw/HTN2024",
+    "fetched_at": "2026-07-26T11:47:35.009172+00:00",
+    "core": {
+      "stargazer_count": 3,
+      "pushed_at": "2024-09-16T15:10:16Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "TypeScript",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "zxTomw"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "alxgpt/kiwi-site",
+    "url": "https://github.com/alxgpt/kiwi-site",
+    "fetched_at": "2026-07-26T11:47:35.544509+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-02-14T09:54:18Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "HTML",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "alxgpt"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "pmmccorkell/gpt",
+    "url": "https://github.com/pmmccorkell/gpt",
+    "fetched_at": "2026-07-26T11:47:36.049290+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-02-26T16:29:23Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "pmmccorkell"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "luisntaboada1/trainer",
+    "url": "https://github.com/luisntaboada1/trainer",
+    "fetched_at": "2026-07-26T11:47:36.599987+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-09-13T01:47:45Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "luisntaboada1"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Aayman-star/poetify_chat",
+    "url": "https://github.com/Aayman-star/poetify_chat",
+    "fetched_at": "2026-07-26T11:47:37.265410+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-01-04T19:53:40Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "Aayman-star"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "DevAakif/ballerina_assistant",
+    "url": "https://github.com/DevAakif/ballerina_assistant",
+    "fetched_at": "2026-07-26T11:47:37.818963+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-08-27T08:07:54Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "DevAakif"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Gurgenci/probot",
+    "url": "https://github.com/Gurgenci/probot",
+    "fetched_at": "2026-07-26T11:47:38.356322+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-02-17T03:14:42Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "HTML",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "Gurgenci"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "strangeloopcanon/twain",
+    "url": "https://github.com/strangeloopcanon/twain",
+    "fetched_at": "2026-07-26T11:47:38.926678+00:00",
+    "core": {
+      "stargazer_count": 2,
+      "pushed_at": "2024-04-30T20:13:16Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Writes a short story based on your prompt",
+      "license": null,
+      "owner_login": "strangeloopcanon"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Syed007Hassan/Voice-Assistants-Bland-Vapi",
+    "url": "https://github.com/Syed007Hassan/Voice-Assistants-Bland-Vapi",
+    "fetched_at": "2026-07-26T11:47:39.453775+00:00",
+    "core": {
+      "stargazer_count": 2,
+      "pushed_at": "2024-05-26T21:14:52Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Voice Assistant using Vapi AI in Fast API/Flask using function calling and streaming endpoint of OpenAI",
+      "license": null,
+      "owner_login": "Syed007Hassan"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "neonadeuli-project/neonadeuli-ai",
+    "url": "https://github.com/neonadeuli-project/neonadeuli-ai",
+    "fetched_at": "2026-07-26T11:47:39.978723+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-12-06T08:24:46Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "너나들이 챗봇 테스트 공간입니다.",
+      "license": null,
+      "owner_login": "neonadeuli-project"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "callzhang/chatbot",
+    "url": "https://github.com/callzhang/chatbot",
+    "fetched_at": "2026-07-26T11:47:40.876695+00:00",
+    "core": {
+      "stargazer_count": 2,
+      "pushed_at": "2025-09-11T18:42:30Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "chatbot using ChatGPT",
+      "license": null,
+      "owner_login": "callzhang"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "tarodo/gpt_assist",
+    "url": "https://github.com/tarodo/gpt_assist",
+    "fetched_at": "2026-07-26T11:47:41.797275+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2023-12-02T13:09:35Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "tarodo"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "studiawan/llm-forensic-timeline",
+    "url": "https://github.com/studiawan/llm-forensic-timeline",
+    "fetched_at": "2026-07-26T11:47:42.810919+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2025-11-10T14:59:09Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "A standardized methodology and dataset for evaluating LLM-based digital forensic timeline analysis",
+      "license": null,
+      "owner_login": "studiawan"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "PascalHamar/murder-mistery",
+    "url": "https://github.com/PascalHamar/murder-mistery",
+    "fetched_at": "2026-07-26T11:47:43.384766+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2024-01-15T14:37:10Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "generative ai based content generator for a murder mistery game ",
+      "license": null,
+      "owner_login": "PascalHamar"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "MarcoAurelioMeneses/Openai_pdfReader",
+    "url": "https://github.com/MarcoAurelioMeneses/Openai_pdfReader",
+    "fetched_at": "2026-07-26T11:47:43.998102+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-07-23T21:52:52Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "MarcoAurelioMeneses"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "ShiftLeftSec/AI-Speech",
+    "url": "https://github.com/ShiftLeftSec/AI-Speech",
+    "fetched_at": "2026-07-26T11:47:44.576072+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2026-01-11T10:31:11Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "AI-speech 3 amigos",
+      "license": null,
+      "owner_login": "ShiftLeftSec"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "smgabardo/AI_assistant",
+    "url": "https://github.com/smgabardo/AI_assistant",
+    "fetched_at": "2026-07-26T11:47:45.165274+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-06-10T14:46:56Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "smgabardo"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "AlfredAR8/Music_Suggestion_AI",
+    "url": "https://github.com/AlfredAR8/Music_Suggestion_AI",
+    "fetched_at": "2026-07-26T11:47:45.707228+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-06-13T22:03:13Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "AlfredAR8"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "nicoataiza/mdt-genai",
+    "url": "https://github.com/nicoataiza/mdt-genai",
+    "fetched_at": "2026-07-26T11:47:46.279234+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2025-12-02T16:03:25Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "nicoataiza"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "veerbeek/agents",
+    "url": "https://github.com/veerbeek/agents",
+    "fetched_at": "2026-07-26T11:47:46.764942+00:00",
+    "core": {
+      "stargazer_count": 5,
+      "pushed_at": "2024-10-16T19:31:24Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "veerbeek"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "BoshiLee/multimodal_practice",
+    "url": "https://github.com/BoshiLee/multimodal_practice",
+    "fetched_at": "2026-07-26T11:47:47.301290+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-03-18T05:58:25Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "HTML",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "BoshiLee"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "medialab/llm-scraping-experiments",
+    "url": "https://github.com/medialab/llm-scraping-experiments",
+    "fetched_at": "2026-07-26T11:47:47.883921+00:00",
+    "core": {
+      "stargazer_count": 2,
+      "pushed_at": "2024-10-09T14:18:02Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Experiments from 2024 Copenhagen \"Scraping with Generative AI\" sprint",
+      "license": null,
+      "owner_login": "medialab"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "simoncwang/RAGQuiz",
+    "url": "https://github.com/simoncwang/RAGQuiz",
+    "fetched_at": "2026-07-26T11:47:48.776935+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-01-09T05:40:06Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "A personalized quiz system using retrieval augmented generation.",
+      "license": null,
+      "owner_login": "simoncwang"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "JaredD-SWENG/CARL-Prototype",
+    "url": "https://github.com/JaredD-SWENG/CARL-Prototype",
+    "fetched_at": "2026-07-26T11:47:49.328866+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-03-08T17:11:10Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "JaredD-SWENG"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "josh956/Assistants",
+    "url": "https://github.com/josh956/Assistants",
+    "fetched_at": "2026-07-26T11:47:49.887547+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-06-17T19:09:48Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "josh956"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "DiscursiveNetworks/FOO_QtPy",
+    "url": "https://github.com/DiscursiveNetworks/FOO_QtPy",
+    "fetched_at": "2026-07-26T11:47:50.410693+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2025-12-04T06:09:49Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "DiscursiveNetworks"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "HugoLB0/gpt-4-enhanced",
+    "url": "https://github.com/HugoLB0/gpt-4-enhanced",
+    "fetched_at": "2026-07-26T11:47:50.975129+00:00",
+    "core": {
+      "stargazer_count": 17,
+      "pushed_at": "2024-01-18T15:21:48Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "OpenAI GPT-4 assistant, combined with the power of YoloV8 realtime object detection, Whisper speech recognition, text to speech and google browsing feature.",
+      "license": null,
+      "owner_login": "HugoLB0"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "waltercrastobr/Projeto-D.S",
+    "url": "https://github.com/waltercrastobr/Projeto-D.S",
+    "fetched_at": "2026-07-26T11:47:51.528132+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2024-12-06T18:42:57Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Repositório criado para armazenar os arquivos do projeto de Desenvolvimento de Software",
+      "license": null,
+      "owner_login": "waltercrastobr"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "HectorD28/asistente-ia-data",
+    "url": "https://github.com/HectorD28/asistente-ia-data",
+    "fetched_at": "2026-07-26T11:47:52.055530+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-11-27T16:41:00Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "HectorD28"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "zbailey83/RBI-BOT",
+    "url": "https://github.com/zbailey83/RBI-BOT",
+    "fetched_at": "2026-07-26T11:47:52.567658+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2023-12-06T08:14:08Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "zbailey83"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "965311532/ariadne",
+    "url": "https://github.com/965311532/ariadne",
+    "fetched_at": "2026-07-26T11:47:53.111969+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2023-11-08T20:05:21Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "965311532"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "cutelove/Davinci-demos",
+    "url": "https://github.com/cutelove/Davinci-demos",
+    "fetched_at": "2026-07-26T11:47:53.682832+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2024-07-31T14:08:06Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "cutelove"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "IamHussain503/pdf_qa",
+    "url": "https://github.com/IamHussain503/pdf_qa",
+    "fetched_at": "2026-07-26T11:47:54.225866+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-11-15T20:13:23Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "pdf question answer",
+      "license": null,
+      "owner_login": "IamHussain503"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "wwa/SCAssistant",
+    "url": "https://github.com/wwa/SCAssistant",
+    "fetched_at": "2026-07-26T11:47:54.777024+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2024-04-16T21:35:19Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "GPT-4 driven side-channel attacks on physical hardware using ChipWhisperer",
+      "license": null,
+      "owner_login": "wwa"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Tzeng811321/DeepLearning_Final",
+    "url": "https://github.com/Tzeng811321/DeepLearning_Final",
+    "fetched_at": "2026-07-26T11:47:55.335131+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2025-06-15T13:04:47Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "煥勳的幻想世界",
+      "license": null,
+      "owner_login": "Tzeng811321"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "innitman/masterclassaipanel",
+    "url": "https://github.com/innitman/masterclassaipanel",
+    "fetched_at": "2026-07-26T11:47:55.891886+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-02-17T14:32:37Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "innitman"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "2024-IBK-COP/fit-core",
+    "url": "https://github.com/2024-IBK-COP/fit-core",
+    "fetched_at": "2026-07-26T11:47:56.432927+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-11-27T06:08:29Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "2024-IBK-COP"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "data-ai-insight/gpt-challenge",
+    "url": "https://github.com/data-ai-insight/gpt-challenge",
+    "fetched_at": "2026-07-26T11:47:56.968472+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-12-28T13:08:00Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Jupyter Notebook",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "nomad coders fullstack gpt challenges",
+      "license": null,
+      "owner_login": "data-ai-insight"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "DanielYu0713/AIAgent-2025-WebVoyager-Mult-Agent",
+    "url": "https://github.com/DanielYu0713/AIAgent-2025-WebVoyager-Mult-Agent",
+    "fetched_at": "2026-07-26T11:47:57.507732+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-05-15T03:00:41Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Homework2",
+      "license": null,
+      "owner_login": "DanielYu0713"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "huydevct/openai-file-search",
+    "url": "https://github.com/huydevct/openai-file-search",
+    "fetched_at": "2026-07-26T11:47:58.300570+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-02-08T04:30:07Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "huydevct"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "shjung1994/pythonsource",
+    "url": "https://github.com/shjung1994/pythonsource",
+    "fetched_at": "2026-07-26T11:47:59.220798+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-07-23T09:43:21Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Jupyter Notebook",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "shjung1994"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "ManishAradwad/autods",
+    "url": "https://github.com/ManishAradwad/autods",
+    "fetched_at": "2026-07-26T11:47:59.772830+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-02-21T12:51:29Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "ManishAradwad"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "arkCyber/AI-Forward",
+    "url": "https://github.com/arkCyber/AI-Forward",
+    "fetched_at": "2026-07-26T11:48:00.403060+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-06-19T05:29:38Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "arkCyber"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "knowledgetechnologyuhh/ELMiRA",
+    "url": "https://github.com/knowledgetechnologyuhh/ELMiRA",
+    "fetched_at": "2026-07-26T11:48:00.967228+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2024-10-23T13:26:32Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "Embodying Language Models in Robot Action",
+      "license": null,
+      "owner_login": "knowledgetechnologyuhh"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "paulcode123/SciWeb",
+    "url": "https://github.com/paulcode123/SciWeb",
+    "fetched_at": "2026-07-26T11:48:01.504515+00:00",
+    "core": {
+      "stargazer_count": 3,
+      "pushed_at": "2025-03-29T12:44:58Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "JavaScript",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "WebDev Initiative to improve the academic experience at BxSci",
+      "license": null,
+      "owner_login": "paulcode123"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "tungnhann/testChatBotNTN248",
+    "url": "https://github.com/tungnhann/testChatBotNTN248",
+    "fetched_at": "2026-07-26T11:48:02.024426+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2026-07-25T20:39:27Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "tungnhann"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "lawbreaker2022/FixDrive2025",
+    "url": "https://github.com/lawbreaker2022/FixDrive2025",
+    "fetched_at": "2026-07-26T11:48:02.593052+00:00",
+    "core": {
+      "stargazer_count": 2,
+      "pushed_at": "2025-02-10T11:39:19Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "The source code repository for the ICSE 2025 paper \"FixDrive: Automatically Repairing Autonomous Vehicle Driving Behaviour for $0.08 per Violation\".",
+      "license": null,
+      "owner_login": "lawbreaker2022"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "emeeran/AI_News_Summarizor",
+    "url": "https://github.com/emeeran/AI_News_Summarizor",
+    "fetched_at": "2026-07-26T11:48:03.125134+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-05-27T09:05:46Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "emeeran"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "ritsrnjn/self-learning-ai-influencer",
+    "url": "https://github.com/ritsrnjn/self-learning-ai-influencer",
+    "fetched_at": "2026-07-26T11:48:03.674609+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2024-11-17T06:31:07Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "ritsrnjn"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Renda02/ai-challenge-agent",
+    "url": "https://github.com/Renda02/ai-challenge-agent",
+    "fetched_at": "2026-07-26T11:48:04.204650+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-05-28T18:58:06Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "Renda02"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "marckernest/streamlit_SSN",
+    "url": "https://github.com/marckernest/streamlit_SSN",
+    "fetched_at": "2026-07-26T11:48:04.736681+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2026-05-08T04:42:20Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "A chatbot with audio input/out which helps seniors navigate senior services, like social security benefits",
+      "license": null,
+      "owner_login": "marckernest"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "ahonnecke/hagglebot",
+    "url": "https://github.com/ahonnecke/hagglebot",
+    "fetched_at": "2026-07-26T11:48:05.310331+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-09-12T19:05:43Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "ahonnecke"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Sacred-G/complegalai",
+    "url": "https://github.com/Sacred-G/complegalai",
+    "fetched_at": "2026-07-26T11:48:05.925250+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-03-08T21:51:25Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "Sacred-G"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "comppolicylab/pingpong",
+    "url": "https://github.com/comppolicylab/pingpong",
+    "fetched_at": "2026-07-26T11:48:06.448434+00:00",
+    "core": {
+      "stargazer_count": 4,
+      "pushed_at": "2026-07-24T17:23:14Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "A software platform carefully designed for AI-driven learning.",
+      "license": null,
+      "owner_login": "comppolicylab"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "ArehmanSiddiqi/TBD_Chatbot",
+    "url": "https://github.com/ArehmanSiddiqi/TBD_Chatbot",
+    "fetched_at": "2026-07-26T11:48:06.976061+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-06-27T17:06:52Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "HTML",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Django Chatbot",
+      "license": null,
+      "owner_login": "ArehmanSiddiqi"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "ehzawad/intent_mapper",
+    "url": "https://github.com/ehzawad/intent_mapper",
+    "fetched_at": "2026-07-26T11:48:07.515361+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-05-20T17:56:51Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "ehzawad"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "jacobfor/Assignment_Day18",
+    "url": "https://github.com/jacobfor/Assignment_Day18",
+    "fetched_at": "2026-07-26T11:48:08.028428+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-09-15T23:42:24Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "jacobfor"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "workmusicalflow/intelligent-transcription",
+    "url": "https://github.com/workmusicalflow/intelligent-transcription",
+    "fetched_at": "2026-07-26T11:48:08.563873+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2026-01-26T10:28:43Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Powerful application for transcribe audio and video files into text, with additional features for paraphrasing and contextual chat.",
+      "license": null,
+      "owner_login": "workmusicalflow"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Aayman-star/finanacialassistantopenai",
+    "url": "https://github.com/Aayman-star/finanacialassistantopenai",
+    "fetched_at": "2026-07-26T11:48:09.117051+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2023-12-25T09:39:28Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "Aayman-star"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Arvind644/LLM-examples",
+    "url": "https://github.com/Arvind644/LLM-examples",
+    "fetched_at": "2026-07-26T11:48:09.657024+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-05-26T12:20:56Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "Arvind644"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "marrokyoung/PirateBot",
+    "url": "https://github.com/marrokyoung/PirateBot",
+    "fetched_at": "2026-07-26T11:48:10.732147+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-05-26T00:30:00Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "A discord bot that acts like a pirate in conversation.",
+      "license": null,
+      "owner_login": "marrokyoung"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Saad4858/Pandas",
+    "url": "https://github.com/Saad4858/Pandas",
+    "fetched_at": "2026-07-26T11:48:11.344968+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-06-19T19:21:04Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "Saad4858"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Zangir/LLM-for-CP",
+    "url": "https://github.com/Zangir/LLM-for-CP",
+    "fetched_at": "2026-07-26T11:48:12.287284+00:00",
+    "core": {
+      "stargazer_count": 13,
+      "pushed_at": "2024-10-03T15:22:19Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Jupyter Notebook",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "Zangir"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "sayonsom/indiandiscomtariffrates",
+    "url": "https://github.com/sayonsom/indiandiscomtariffrates",
+    "fetched_at": "2026-07-26T11:48:12.841138+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-11-27T08:10:54Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "sayonsom"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "aiXpertLab/Vector-TMDB-Car-Hotel",
+    "url": "https://github.com/aiXpertLab/Vector-TMDB-Car-Hotel",
+    "fetched_at": "2026-07-26T11:48:13.425190+00:00",
+    "core": {
+      "stargazer_count": 3,
+      "pushed_at": "2024-07-27T03:36:27Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "Semantic Search With Vectors, ChromaDB Qdrant",
+      "license": null,
+      "owner_login": "aiXpertLab"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "hatieku-boateng-pu/RAG_PU",
+    "url": "https://github.com/hatieku-boateng-pu/RAG_PU",
+    "fetched_at": "2026-07-26T11:48:14.040705+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2026-02-03T17:18:32Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "RAG Proof of Concept ",
+      "license": null,
+      "owner_login": "hatieku-boateng-pu"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "vishantbhadana/firstapp",
+    "url": "https://github.com/vishantbhadana/firstapp",
+    "fetched_at": "2026-07-26T11:48:14.579659+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-04-08T06:09:54Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "vishantbhadana"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Alexander-Gmyrek/ProjectEscape",
+    "url": "https://github.com/Alexander-Gmyrek/ProjectEscape",
+    "fetched_at": "2026-07-26T11:48:15.270322+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-05-02T03:28:38Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "Alexander-Gmyrek"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "ahmed-shariff/dotfiles",
+    "url": "https://github.com/ahmed-shariff/dotfiles",
+    "fetched_at": "2026-07-26T11:48:15.800825+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2026-07-25T23:57:53Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Emacs Lisp",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "all my configuration files",
+      "license": null,
+      "owner_login": "ahmed-shariff"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "jernejc/ai-assistant-python",
+    "url": "https://github.com/jernejc/ai-assistant-python",
+    "fetched_at": "2026-07-26T11:48:16.339135+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-01-10T16:34:53Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "jernejc"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "ShiftLeftSec/AISQLite",
+    "url": "https://github.com/ShiftLeftSec/AISQLite",
+    "fetched_at": "2026-07-26T11:48:16.926884+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2026-01-11T10:35:12Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "SQL and graph production with AI",
+      "license": null,
+      "owner_login": "ShiftLeftSec"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "mloynd/Bridge",
+    "url": "https://github.com/mloynd/Bridge",
+    "fetched_at": "2026-07-26T11:48:17.965510+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-06-21T13:35:40Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "mloynd"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "dhyn2300/askKonyangs",
+    "url": "https://github.com/dhyn2300/askKonyangs",
+    "fetched_at": "2026-07-26T11:48:18.528881+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-07-18T10:01:32Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "CSS",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "https://github.com/dhyn2300/askKonyang.git",
+      "license": null,
+      "owner_login": "dhyn2300"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "praprama/SocrAItes",
+    "url": "https://github.com/praprama/SocrAItes",
+    "fetched_at": "2026-07-26T11:48:19.112735+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2024-10-10T14:32:01Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Repository for the socraites project",
+      "license": null,
+      "owner_login": "praprama"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "vasceannie/SWE-Agent",
+    "url": "https://github.com/vasceannie/SWE-Agent",
+    "fetched_at": "2026-07-26T11:48:19.643529+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-08-28T17:43:21Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "vasceannie"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "MattKotzbauer/biomedical-pdf-reader",
+    "url": "https://github.com/MattKotzbauer/biomedical-pdf-reader",
+    "fetched_at": "2026-07-26T11:48:20.181432+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2024-08-29T21:06:01Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "PDF -> Slideshow 😎",
+      "license": null,
+      "owner_login": "MattKotzbauer"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "johannesaschoff/cs_demonstration",
+    "url": "https://github.com/johannesaschoff/cs_demonstration",
+    "fetched_at": "2026-07-26T11:48:20.739718+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-12-15T13:02:46Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "johannesaschoff"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "mahmoud-bathish/Imam_Ghazali_Assistant_API",
+    "url": "https://github.com/mahmoud-bathish/Imam_Ghazali_Assistant_API",
+    "fetched_at": "2026-07-26T11:48:21.250628+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-05-13T19:26:49Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "mahmoud-bathish"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Ampersand-Alexander/Eris-Discord-Bot",
+    "url": "https://github.com/Ampersand-Alexander/Eris-Discord-Bot",
+    "fetched_at": "2026-07-26T11:48:21.840506+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-11-04T18:10:48Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Jobless Reincarnation Anime Girl Eris is here to join your discord server",
+      "license": null,
+      "owner_login": "Ampersand-Alexander"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "KumarLakshmanan/icsoft_ai",
+    "url": "https://github.com/KumarLakshmanan/icsoft_ai",
+    "fetched_at": "2026-07-26T11:48:22.388086+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-04-09T06:51:20Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "KumarLakshmanan"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Ravshanbe/heroku",
+    "url": "https://github.com/Ravshanbe/heroku",
+    "fetched_at": "2026-07-26T11:48:22.898492+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-11-08T04:38:01Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "all the deployed application will be here",
+      "license": null,
+      "owner_login": "Ravshanbe"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "flowgeniusmz/FEOCAssistant",
+    "url": "https://github.com/flowgeniusmz/FEOCAssistant",
+    "fetched_at": "2026-07-26T11:48:23.447424+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2023-12-12T22:51:57Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "flowgeniusmz"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Grunited/Gru-main",
+    "url": "https://github.com/Grunited/Gru-main",
+    "fetched_at": "2026-07-26T11:48:23.980523+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2024-06-05T06:46:42Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Jupyter Notebook",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "accessibility agent w/ windows accessibility and browser automation",
+      "license": null,
+      "owner_login": "Grunited"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Osliani/API_JUMO",
+    "url": "https://github.com/Osliani/API_JUMO",
+    "fetched_at": "2026-07-26T11:48:24.540564+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-08-27T13:21:20Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "Osliani"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "yirgareminick/uganda-new-api",
+    "url": "https://github.com/yirgareminick/uganda-new-api",
+    "fetched_at": "2026-07-26T11:48:25.394531+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-08-30T19:49:27Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Facilitates OpenAi communication to Android application",
+      "license": null,
+      "owner_login": "yirgareminick"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "jorelvcode/RescueAI",
+    "url": "https://github.com/jorelvcode/RescueAI",
+    "fetched_at": "2026-07-26T11:48:25.931600+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-05-16T14:42:39Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "jorelvcode"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "SaqibAzad/Whsatsapp-2",
+    "url": "https://github.com/SaqibAzad/Whsatsapp-2",
+    "fetched_at": "2026-07-26T11:48:26.484796+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-05-17T09:51:55Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "SaqibAzad"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Likhitha276/Interactive-Art-Gallery-with-OpenAI-Integration",
+    "url": "https://github.com/Likhitha276/Interactive-Art-Gallery-with-OpenAI-Integration",
+    "fetched_at": "2026-07-26T11:48:27.292121+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-12-06T15:50:47Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Gallery is a modern web application that seamlessly blends art appreciation with interactive AI. Built with FastAPI, it showcases a digital art gallery and features a dynamic chatbot powered by OpenAI's API. This project allows users to explore artwork and engage in conversational interactions, offering a unique and personalized experience.",
+      "license": null,
+      "owner_login": "Likhitha276"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "seojaeohcode/SID",
+    "url": "https://github.com/seojaeohcode/SID",
+    "fetched_at": "2026-07-26T11:48:27.822869+00:00",
+    "core": {
+      "stargazer_count": 3,
+      "pushed_at": "2024-11-08T17:29:15Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "C++",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "Co-Data-Station 대회 출품작 (TEAM NOTT)",
+      "license": null,
+      "owner_login": "seojaeohcode"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "TechNerdXp/seotools",
+    "url": "https://github.com/TechNerdXp/seotools",
+    "fetched_at": "2026-07-26T11:48:28.399825+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-04-23T17:16:40Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "JavaScript",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "basically for splitting keywords into specs columns using openai API",
+      "license": null,
+      "owner_login": "TechNerdXp"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "rudraabhilash/B.Tech_Python",
+    "url": "https://github.com/rudraabhilash/B.Tech_Python",
+    "fetched_at": "2026-07-26T11:48:28.954314+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2026-01-06T13:34:54Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Jupyter Notebook",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "rudraabhilash"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "roger-payload/marvelstack_public_v1",
+    "url": "https://github.com/roger-payload/marvelstack_public_v1",
+    "fetched_at": "2026-07-26T11:48:29.484645+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-06-03T09:49:42Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "marvelstack_public_v1",
+      "license": null,
+      "owner_login": "roger-payload"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Hackersmate-Aditya/InternalBot",
+    "url": "https://github.com/Hackersmate-Aditya/InternalBot",
+    "fetched_at": "2026-07-26T11:48:30.018099+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-03-14T08:54:08Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "Hackersmate-Aditya"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "juanjaragavi/juana-ui-gpt-4",
+    "url": "https://github.com/juanjaragavi/juana-ui-gpt-4",
+    "fetched_at": "2026-07-26T11:48:30.523065+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2023-12-03T15:15:48Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "juanjaragavi"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "MahmoudHanyFathalla/Egyptian-Arabic-CV-Generator-Assistant",
+    "url": "https://github.com/MahmoudHanyFathalla/Egyptian-Arabic-CV-Generator-Assistant",
+    "fetched_at": "2026-07-26T11:48:31.059291+00:00",
+    "core": {
+      "stargazer_count": 2,
+      "pushed_at": "2025-05-08T08:04:16Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Create professional CVs in Arabic, tailored specifically for Egyptian users. The project leverages voice input to collect user responses, transcribes the audio into text, and generates a well-structured, professional CV using OpenAI's GPT-4 model. The system is built with Flask for the backend and integrates Whisper for audio transcription",
+      "license": null,
+      "owner_login": "MahmoudHanyFathalla"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "yeonwoo378/REMEDI",
+    "url": "https://github.com/yeonwoo378/REMEDI",
+    "fetched_at": "2026-07-26T11:48:31.617389+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-06-18T16:00:53Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "EE474 term project",
+      "license": null,
+      "owner_login": "yeonwoo378"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "adikul358/writemyprd",
+    "url": "https://github.com/adikul358/writemyprd",
+    "fetched_at": "2026-07-26T11:48:32.182731+00:00",
+    "core": {
+      "stargazer_count": 2,
+      "pushed_at": "2025-03-24T13:53:48Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "HTML",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Generate product requirement documents (PRDs) from simple inputs using OpenAI API",
+      "license": null,
+      "owner_login": "adikul358"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "bilal-faisal/financial-analyst",
+    "url": "https://github.com/bilal-faisal/financial-analyst",
+    "fetched_at": "2026-07-26T11:48:32.711956+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-01-03T18:50:03Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "bilal-faisal"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "ziguin0925/mybatis_ex",
+    "url": "https://github.com/ziguin0925/mybatis_ex",
+    "fetched_at": "2026-07-26T11:48:33.277296+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-11-08T07:20:13Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Java",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "mybatis_ex",
+      "license": null,
+      "owner_login": "ziguin0925"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "dannybreal/webflow",
+    "url": "https://github.com/dannybreal/webflow",
+    "fetched_at": "2026-07-26T11:48:33.820859+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-10-09T09:38:59Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "dannybreal"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Pash10g/mongo-data-generator",
+    "url": "https://github.com/Pash10g/mongo-data-generator",
+    "fetched_at": "2026-07-26T11:48:34.316522+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-07-04T13:52:17Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "Pash10g"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "m4tthw-xu/reservation_bot",
+    "url": "https://github.com/m4tthw-xu/reservation_bot",
+    "fetched_at": "2026-07-26T11:48:34.914720+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-07-02T16:28:41Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "m4tthw-xu"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "sarthi-mathuria/hackathon",
+    "url": "https://github.com/sarthi-mathuria/hackathon",
+    "fetched_at": "2026-07-26T11:48:35.521303+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-07-26T16:41:19Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "sarthi-mathuria"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "tamara2101/genaiapp",
+    "url": "https://github.com/tamara2101/genaiapp",
+    "fetched_at": "2026-07-26T11:48:36.050154+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-12-18T10:53:12Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "tamara2101"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "cian-mcintyre/election-helper",
+    "url": "https://github.com/cian-mcintyre/election-helper",
+    "fetched_at": "2026-07-26T11:48:36.586681+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-01-21T11:10:33Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "cian-mcintyre"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "nurciuoli/oa-omni",
+    "url": "https://github.com/nurciuoli/oa-omni",
+    "fetched_at": "2026-07-26T11:48:37.156607+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-05-18T18:48:35Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Initial work with gpt4o",
+      "license": null,
+      "owner_login": "nurciuoli"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "lenzen-lysander/bachelor-project",
+    "url": "https://github.com/lenzen-lysander/bachelor-project",
+    "fetched_at": "2026-07-26T11:48:37.712432+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-11-29T19:11:43Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Code for my bachelor project, aiming to extract statistiscal values from research papers.",
+      "license": null,
+      "owner_login": "lenzen-lysander"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "yhfgyyf/ChatGPT-Assistants",
+    "url": "https://github.com/yhfgyyf/ChatGPT-Assistants",
+    "fetched_at": "2026-07-26T11:48:38.275385+00:00",
+    "core": {
+      "stargazer_count": 5,
+      "pushed_at": "2023-11-16T06:02:00Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "chatgpt assistants 示例,配置基础文件后可直接运行。",
+      "license": null,
+      "owner_login": "yhfgyyf"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "chanukaabeysinghe1031/smart_baby_ai",
+    "url": "https://github.com/chanukaabeysinghe1031/smart_baby_ai",
+    "fetched_at": "2026-07-26T11:48:38.799272+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-09-30T01:00:37Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "chanukaabeysinghe1031"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "dglen23/Senior-Project",
+    "url": "https://github.com/dglen23/Senior-Project",
+    "fetched_at": "2026-07-26T11:48:39.335692+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2024-12-05T22:02:17Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "dglen23"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "stefanhermes-code/PUExpertCenter",
+    "url": "https://github.com/stefanhermes-code/PUExpertCenter",
+    "fetched_at": "2026-07-26T11:48:39.854563+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2026-07-21T10:25:55Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Answering all questions living in the PU industry ecosysteem based on OpenAI and a KnowledgeBase",
+      "license": null,
+      "owner_login": "stefanhermes-code"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "EthanHoman/CareerCupid",
+    "url": "https://github.com/EthanHoman/CareerCupid",
+    "fetched_at": "2026-07-26T11:48:40.384960+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-09-15T16:56:20Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "EthanHoman"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "olasegirioluwa3/ai-conversation-for-web",
+    "url": "https://github.com/olasegirioluwa3/ai-conversation-for-web",
+    "fetched_at": "2026-07-26T11:48:40.929486+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-10-06T18:58:54Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "olasegirioluwa3"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "MbuviM/Tourism-Hotel-Rates-LLM",
+    "url": "https://github.com/MbuviM/Tourism-Hotel-Rates-LLM",
+    "fetched_at": "2026-07-26T11:48:41.484508+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-10-27T14:27:48Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "This is a LLM built by OpenAI Assistants API to help analyze hotel rates for tourists. ",
+      "license": null,
+      "owner_login": "MbuviM"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "asalazargo/emotion_detection_thesis",
+    "url": "https://github.com/asalazargo/emotion_detection_thesis",
+    "fetched_at": "2026-07-26T11:48:42.028214+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-08-05T05:15:05Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "asalazargo"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "martinyanev94/BookToCourse",
+    "url": "https://github.com/martinyanev94/BookToCourse",
+    "fetched_at": "2026-07-26T11:48:42.626204+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2026-02-14T22:05:54Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "martinyanev94"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "tcqin/devin_ai",
+    "url": "https://github.com/tcqin/devin_ai",
+    "fetched_at": "2026-07-26T11:48:43.190276+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-04-02T03:45:03Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "My attempt at replicating Devin.",
+      "license": null,
+      "owner_login": "tcqin"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Kamiel-Fokkink/zerodha-agent",
+    "url": "https://github.com/Kamiel-Fokkink/zerodha-agent",
+    "fetched_at": "2026-07-26T11:48:43.747032+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-08-13T17:26:00Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "AI agent to query Zerodha knowledge base",
+      "license": null,
+      "owner_login": "Kamiel-Fokkink"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "eportaro/assistant-openai-rag-gcr",
+    "url": "https://github.com/eportaro/assistant-openai-rag-gcr",
+    "fetched_at": "2026-07-26T11:48:44.272348+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-07-06T06:54:14Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Agente virtual con RAG + tools usando openai platform",
+      "license": null,
+      "owner_login": "eportaro"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "gbusto/Team-Chat",
+    "url": "https://github.com/gbusto/Team-Chat",
+    "fetched_at": "2026-07-26T11:48:44.800226+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-05-25T12:40:55Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "gbusto"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "eka-care/dpi-qna-bot-",
+    "url": "https://github.com/eka-care/dpi-qna-bot-",
+    "fetched_at": "2026-07-26T11:48:45.343064+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-05-19T14:24:01Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "eka-care"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "bperak/adraiapa_assistant",
+    "url": "https://github.com/bperak/adraiapa_assistant",
+    "fetched_at": "2026-07-26T11:48:45.881518+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2024-05-13T13:12:38Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "HTML",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Assistant for AdriaPa",
+      "license": null,
+      "owner_login": "bperak"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "haadirakhangi/Codeshastra_CodeOmega",
+    "url": "https://github.com/haadirakhangi/Codeshastra_CodeOmega",
+    "fetched_at": "2026-07-26T11:48:46.405068+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-03-31T05:21:01Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "haadirakhangi"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "saipavan-p/Assistance",
+    "url": "https://github.com/saipavan-p/Assistance",
+    "fetched_at": "2026-07-26T11:48:46.950155+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-07-16T11:58:04Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "NavigAide Health ",
+      "license": null,
+      "owner_login": "saipavan-p"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "brandoncarone/SoundSignature",
+    "url": "https://github.com/brandoncarone/SoundSignature",
+    "fetched_at": "2026-07-26T11:48:47.487651+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2026-07-21T00:02:04Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Repository used to run the SoundSignature app on Streamlit",
+      "license": null,
+      "owner_login": "brandoncarone"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "plantgroup1987/MyPetLink",
+    "url": "https://github.com/plantgroup1987/MyPetLink",
+    "fetched_at": "2026-07-26T11:48:48.028488+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-06-21T02:47:33Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "MyPetLink updates",
+      "license": null,
+      "owner_login": "plantgroup1987"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "MdSuhaibSafwan/Natgrove-Backend",
+    "url": "https://github.com/MdSuhaibSafwan/Natgrove-Backend",
+    "fetched_at": "2026-07-26T11:48:48.593226+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-05-18T15:48:19Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "CSS",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "MdSuhaibSafwan"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "gabrielchua/oai-assistant-streaming-st-demo",
+    "url": "https://github.com/gabrielchua/oai-assistant-streaming-st-demo",
+    "fetched_at": "2026-07-26T11:48:49.160399+00:00",
+    "core": {
+      "stargazer_count": 9,
+      "pushed_at": "2024-05-02T14:32:28Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Example of streaming with OpenAI's Assistant API in Streamlit",
+      "license": null,
+      "owner_login": "gabrielchua"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "AustingDong/CoverLetter_Generator",
+    "url": "https://github.com/AustingDong/CoverLetter_Generator",
+    "fetched_at": "2026-07-26T11:48:49.660036+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-09-10T15:32:59Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Jupyter Notebook",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "AustingDong"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "SixthFactor/ChatBot",
+    "url": "https://github.com/SixthFactor/ChatBot",
+    "fetched_at": "2026-07-26T11:48:50.293782+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-07-13T11:23:09Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "SixthFactor"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "dbookstaber/OpenAI_Assistant",
+    "url": "https://github.com/dbookstaber/OpenAI_Assistant",
+    "fetched_at": "2026-07-26T11:48:50.839628+00:00",
+    "core": {
+      "stargazer_count": 12,
+      "pushed_at": "2023-11-29T01:45:07Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Simple demo of OpenAI Assistant with Functions.",
+      "license": null,
+      "owner_login": "dbookstaber"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "irfanghapar/whatsapp-chatbot",
+    "url": "https://github.com/irfanghapar/whatsapp-chatbot",
+    "fetched_at": "2026-07-26T11:48:51.386973+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-11-14T07:07:46Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "irfanghapar"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "juananpe/openai-assistant",
+    "url": "https://github.com/juananpe/openai-assistant",
+    "fetched_at": "2026-07-26T11:48:51.945098+00:00",
+    "core": {
+      "stargazer_count": 8,
+      "pushed_at": "2023-11-08T08:10:15Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "A basic example of how to use the new OpenAI Assistant API (code_interpreter) and Retrieval API ",
+      "license": null,
+      "owner_login": "juananpe"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "sagniho/Genny",
+    "url": "https://github.com/sagniho/Genny",
+    "fetched_at": "2026-07-26T11:48:52.547148+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-05-13T18:56:52Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "sagniho"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "jlegange145299/AliceCigna",
+    "url": "https://github.com/jlegange145299/AliceCigna",
+    "fetched_at": "2026-07-26T11:48:53.091117+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-04-01T12:16:05Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "using hard coded keys",
+      "license": null,
+      "owner_login": "jlegange145299"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "s0m3body/assyst-Cad-assistant",
+    "url": "https://github.com/s0m3body/assyst-Cad-assistant",
+    "fetched_at": "2026-07-26T11:48:53.635399+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-09-16T12:09:10Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "s0m3body"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "geanderson-ai/sdr-ai-engineering",
+    "url": "https://github.com/geanderson-ai/sdr-ai-engineering",
+    "fetched_at": "2026-07-26T11:48:54.141566+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-08-02T13:53:20Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "geanderson-ai"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "andresarevca/AI-Booking-OS",
+    "url": "https://github.com/andresarevca/AI-Booking-OS",
+    "fetched_at": "2026-07-26T11:48:54.717308+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2026-04-12T00:19:47Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "CSS",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "AI Booking OS",
+      "license": null,
+      "owner_login": "andresarevca"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "vincezh2000/Script-agents",
+    "url": "https://github.com/vincezh2000/Script-agents",
+    "fetched_at": "2026-07-26T11:48:55.302751+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-03-05T09:17:18Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "JavaScript",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "vincezh2000"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "vivamini7/math-solving",
+    "url": "https://github.com/vivamini7/math-solving",
+    "fetched_at": "2026-07-26T11:48:55.836427+00:00",
+    "core": {
+      "stargazer_count": 18,
+      "pushed_at": "2024-08-23T19:53:50Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "vivamini7"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "ArchitSP/chatbot",
+    "url": "https://github.com/ArchitSP/chatbot",
+    "fetched_at": "2026-07-26T11:48:56.372598+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-11-07T11:30:11Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "ArchitSP"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "quietloudlab/designmewithme",
+    "url": "https://github.com/quietloudlab/designmewithme",
+    "fetched_at": "2026-07-26T11:48:56.978451+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-06-11T21:59:30Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "This is a co-creative AI experiment. A chatbot that starts with a basic UI, which you co-design with the AI!",
+      "license": null,
+      "owner_login": "quietloudlab"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "confucianfighter/CodeGenerator",
+    "url": "https://github.com/confucianfighter/CodeGenerator",
+    "fetched_at": "2026-07-26T11:48:57.530610+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-05-22T20:27:38Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "General Purpose code generator.",
+      "license": null,
+      "owner_login": "confucianfighter"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "NoronhaT/AtendimentoExcelencia",
+    "url": "https://github.com/NoronhaT/AtendimentoExcelencia",
+    "fetched_at": "2026-07-26T11:48:58.048488+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2024-12-10T00:20:41Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "AGENTE DE IA - DE ATENDIMENTO A EXCELENCIA SANEAMENTO",
+      "license": null,
+      "owner_login": "NoronhaT"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "yun5eong/gpt-api-assistant",
+    "url": "https://github.com/yun5eong/gpt-api-assistant",
+    "fetched_at": "2026-07-26T11:48:58.619262+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-07-17T08:46:39Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Jupyter Notebook",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "GPT api를 가져와 assistant에 tool을 사용해보자",
+      "license": null,
+      "owner_login": "yun5eong"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "victorm44/microintegradoraIA",
+    "url": "https://github.com/victorm44/microintegradoraIA",
+    "fetched_at": "2026-07-26T11:48:59.160738+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-10-26T00:02:47Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "victorm44"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "AkhilTrc/semantic-selection-agent",
+    "url": "https://github.com/AkhilTrc/semantic-selection-agent",
+    "fetched_at": "2026-07-26T11:48:59.716889+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-10-31T16:49:44Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "HTML",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Inspired by Microsoft's Voyager",
+      "license": null,
+      "owner_login": "AkhilTrc"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "MiKapsDev/ChatBot",
+    "url": "https://github.com/MiKapsDev/ChatBot",
+    "fetched_at": "2026-07-26T11:49:00.234382+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2026-05-18T12:15:10Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "HTML",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "ChatBot specialized to ask multiple-choice questions based on a given subject",
+      "license": null,
+      "owner_login": "MiKapsDev"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "jays226/TuneCraftAI",
+    "url": "https://github.com/jays226/TuneCraftAI",
+    "fetched_at": "2026-07-26T11:49:00.822694+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2025-05-18T18:51:43Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "HTML",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Creates an AI-generated Spotify playlist based on a search term",
+      "license": null,
+      "owner_login": "jays226"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "GvHemanth/Prompt-Engineering-GPT-Assistants-API-using-RAG",
+    "url": "https://github.com/GvHemanth/Prompt-Engineering-GPT-Assistants-API-using-RAG",
+    "fetched_at": "2026-07-26T11:49:01.375233+00:00",
+    "core": {
+      "stargazer_count": 5,
+      "pushed_at": "2023-11-30T06:42:42Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "This project showcases the implementation of a prompt engineering using the OpenAI Assistant API, specifically leveraging the Retrieval-Augmented Generation (RAG) system. By integrating cutting-edge language models, the system demonstrates advanced natural language understanding and generation capabilities.",
+      "license": null,
+      "owner_login": "GvHemanth"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "KumarLakshmanan/ashut_ai",
+    "url": "https://github.com/KumarLakshmanan/ashut_ai",
+    "fetched_at": "2026-07-26T11:49:02.096022+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-04-09T06:48:33Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "KumarLakshmanan"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "vishwanath79/aristotle-whatsapp",
+    "url": "https://github.com/vishwanath79/aristotle-whatsapp",
+    "fetched_at": "2026-07-26T11:49:02.643935+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-12-29T06:35:50Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Whatsapp AI bot in Python",
+      "license": null,
+      "owner_login": "vishwanath79"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "pfarrergraf/Kirchenrechts-APP",
+    "url": "https://github.com/pfarrergraf/Kirchenrechts-APP",
+    "fetched_at": "2026-07-26T11:49:03.232276+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-07-29T22:10:43Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "pfarrergraf"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "jtann5/ROB",
+    "url": "https://github.com/jtann5/ROB",
+    "fetched_at": "2026-07-26T11:49:03.841745+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2025-05-12T17:15:35Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Code for Embedded Systems Robotics",
+      "license": null,
+      "owner_login": "jtann5"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "theailifestyle/AssistantsAPI",
+    "url": "https://github.com/theailifestyle/AssistantsAPI",
+    "fetched_at": "2026-07-26T11:49:04.417641+00:00",
+    "core": {
+      "stargazer_count": 117,
+      "pushed_at": "2023-11-10T06:44:43Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "This project is a Streamlit-based web application that leverages OpenAI's Assistants API to provide a ChatGPT-like experience. Users can have real-time conversations with the AI, upload documents to be used as context, and even scrape and convert website content to PDFs to enrich the AI's knowledge base.",
+      "license": null,
+      "owner_login": "theailifestyle"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "itachity/Holomat",
+    "url": "https://github.com/itachity/Holomat",
+    "fetched_at": "2026-07-26T11:49:04.963871+00:00",
+    "core": {
+      "stargazer_count": 20,
+      "pushed_at": "2025-02-19T18:09:04Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Inspired by ConceptBytes' https://github.com/Concept-Bytes/Holomat",
+      "license": null,
+      "owner_login": "itachity"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "sahuidhsu/GPT-KUnit-coder",
+    "url": "https://github.com/sahuidhsu/GPT-KUnit-coder",
+    "fetched_at": "2026-07-26T11:49:05.473998+00:00",
+    "core": {
+      "stargazer_count": 7,
+      "pushed_at": "2024-05-01T21:22:37Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "A simple script to utilize OpenAI Assistant API for KUnit testing",
+      "license": null,
+      "owner_login": "sahuidhsu"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "elchananvol/AIJobScraper",
+    "url": "https://github.com/elchananvol/AIJobScraper",
+    "fetched_at": "2026-07-26T11:49:06.046019+00:00",
+    "core": {
+      "stargazer_count": 4,
+      "pushed_at": "2026-07-18T21:01:16Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "This project enables to scrape jobs from LinkedIn, Glassdoor, Indeed, and ZipRecruiter. The jobs are sent to an AI LLM to determine their suitability for you and organize them in Excel file.",
+      "license": null,
+      "owner_login": "elchananvol"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "SamuelHVRodrigues/Consultas-no-CRM-com-ChatGPT",
+    "url": "https://github.com/SamuelHVRodrigues/Consultas-no-CRM-com-ChatGPT",
+    "fetched_at": "2026-07-26T11:49:06.624363+00:00",
+    "core": {
+      "stargazer_count": 5,
+      "pushed_at": "2024-12-09T19:33:00Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "develop"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "SamuelHVRodrigues"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "ColeHacker381/J.A.R.V.I.S",
+    "url": "https://github.com/ColeHacker381/J.A.R.V.I.S",
+    "fetched_at": "2026-07-26T11:49:07.197404+00:00",
+    "core": {
+      "stargazer_count": 6,
+      "pushed_at": "2025-01-20T22:21:53Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "The full J.A.R.V.I.S. operating system, Mark 5. Has full command capabilities, and runs with the ollama-gemma2 model locally, or the OpenAI API.",
+      "license": null,
+      "owner_login": "ColeHacker381"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "MurphbeckTech/slabstak",
+    "url": "https://github.com/MurphbeckTech/slabstak",
+    "fetched_at": "2026-07-26T11:49:07.709755+00:00",
+    "core": {
+      "stargazer_count": 2,
+      "pushed_at": "2026-01-24T23:11:49Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "SlabStack",
+      "license": null,
+      "owner_login": "MurphbeckTech"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "bicalhobim/ia.rt_bim",
+    "url": "https://github.com/bicalhobim/ia.rt_bim",
+    "fetched_at": "2026-07-26T11:49:08.269571+00:00",
+    "core": {
+      "stargazer_count": 2,
+      "pushed_at": "2024-06-12T19:46:00Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "IART - Inteligência Aumentada para Requisição Técnica",
+      "license": null,
+      "owner_login": "bicalhobim"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "ethansnow2012/snow_openai_recommender_agent",
+    "url": "https://github.com/ethansnow2012/snow_openai_recommender_agent",
+    "fetched_at": "2026-07-26T11:49:08.809033+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-04-07T14:35:26Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Jupyter Notebook",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "ethansnow2012"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "kunggaochicken/bank-statement-reader",
+    "url": "https://github.com/kunggaochicken/bank-statement-reader",
+    "fetched_at": "2026-07-26T11:49:09.320263+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-01-17T22:42:31Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "kunggaochicken"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "WBrooks20/OAIAssistantWrapper",
+    "url": "https://github.com/WBrooks20/OAIAssistantWrapper",
+    "fetched_at": "2026-07-26T11:49:09.879426+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2026-05-19T19:01:28Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "A Simple python package that allows you to interact with an Open AI assistant in a single thread. ",
+      "license": null,
+      "owner_login": "WBrooks20"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "JJkasdae/PaperReader-AI",
+    "url": "https://github.com/JJkasdae/PaperReader-AI",
+    "fetched_at": "2026-07-26T11:49:10.465808+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-09-30T06:44:30Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Read me",
+      "license": null,
+      "owner_login": "JJkasdae"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "sh3ngsh3ng/DMxGPT",
+    "url": "https://github.com/sh3ngsh3ng/DMxGPT",
+    "fetched_at": "2026-07-26T11:49:11.007407+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2023-11-15T13:50:21Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "sh3ngsh3ng"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "boyiny/ai-agent-inno-viz",
+    "url": "https://github.com/boyiny/ai-agent-inno-viz",
+    "fetched_at": "2026-07-26T11:49:11.522913+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-03-24T14:02:18Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "boyiny"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "PAOLT/assistant_examples",
+    "url": "https://github.com/PAOLT/assistant_examples",
+    "fetched_at": "2026-07-26T11:49:12.044555+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-09-12T17:00:04Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "examples with assistant api",
+      "license": null,
+      "owner_login": "PAOLT"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "IngrahamLincoln/remember-wholesale",
+    "url": "https://github.com/IngrahamLincoln/remember-wholesale",
+    "fetched_at": "2026-07-26T11:49:12.640903+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2023-12-05T22:36:12Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Jupyter Notebook",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "IngrahamLincoln"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Parlami-ai/AmiciMontessoriGPT",
+    "url": "https://github.com/Parlami-ai/AmiciMontessoriGPT",
+    "fetched_at": "2026-07-26T11:49:13.177129+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-10-14T01:52:45Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "HTML",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "A chat bot for Amici Trilingual Montessori",
+      "license": null,
+      "owner_login": "Parlami-ai"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "DuvidNote/gpt_tutor",
+    "url": "https://github.com/DuvidNote/gpt_tutor",
+    "fetched_at": "2026-07-26T11:49:13.746822+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2025-05-21T07:29:12Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "A code repository designed to show the best GitHub has to offer.",
+      "license": null,
+      "owner_login": "DuvidNote"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "physicstjc/askme",
+    "url": "https://github.com/physicstjc/askme",
+    "fetched_at": "2026-07-26T11:49:14.281932+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-05-15T04:10:33Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "A bot for Physics questions",
+      "license": null,
+      "owner_login": "physicstjc"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "IrinaBolshagina/hackaton_openAI",
+    "url": "https://github.com/IrinaBolshagina/hackaton_openAI",
+    "fetched_at": "2026-07-26T11:49:14.809770+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-11-13T13:55:11Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "IrinaBolshagina"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "awesomedog213/HomeworkRobot",
+    "url": "https://github.com/awesomedog213/HomeworkRobot",
+    "fetched_at": "2026-07-26T11:49:15.354919+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-10-30T13:33:28Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Code for a robot that does your homework",
+      "license": null,
+      "owner_login": "awesomedog213"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "bshimes12/streamlit_docker_DO",
+    "url": "https://github.com/bshimes12/streamlit_docker_DO",
+    "fetched_at": "2026-07-26T11:49:15.885052+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-09-14T15:28:14Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Demo Streamlit apps",
+      "license": null,
+      "owner_login": "bshimes12"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "pdichone/vincibits-personal-trainer-assistant",
+    "url": "https://github.com/pdichone/vincibits-personal-trainer-assistant",
+    "fetched_at": "2026-07-26T11:49:16.396660+00:00",
+    "core": {
+      "stargazer_count": 38,
+      "pushed_at": "2024-11-09T18:59:44Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "personal trainer assistant with Assistants API",
+      "license": null,
+      "owner_login": "pdichone"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "DubiousLatchkey/future-sight",
+    "url": "https://github.com/DubiousLatchkey/future-sight",
+    "fetched_at": "2026-07-26T11:49:16.976898+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-02-07T19:06:32Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Attempting prediction-based Pokémon battling ai",
+      "license": null,
+      "owner_login": "DubiousLatchkey"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "PavelT2000/MyAiBotTg",
+    "url": "https://github.com/PavelT2000/MyAiBotTg",
+    "fetched_at": "2026-07-26T11:49:17.538064+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2026-04-05T07:14:58Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "PavelT2000"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "ZaryabKhan14/zaryabkhan",
+    "url": "https://github.com/ZaryabKhan14/zaryabkhan",
+    "fetched_at": "2026-07-26T11:49:18.075752+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2023-12-22T06:36:40Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "HTML",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "ZaryabKhan14"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Sumit7568/Mindo-AI-Driven-Mental-Health-Monitoring-System-",
+    "url": "https://github.com/Sumit7568/Mindo-AI-Driven-Mental-Health-Monitoring-System-",
+    "fetched_at": "2026-07-26T11:49:18.639859+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-11-05T18:45:23Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "HTML",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Mindo is an AI-powered web application designed to monitor, support, and improve users’ mental well-being. The platform offers personalized mental health tracking, emotional support, and actionable guidance through intelligent features and community engagement.",
+      "license": null,
+      "owner_login": "Sumit7568"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "sineeli/explore_agents",
+    "url": "https://github.com/sineeli/explore_agents",
+    "fetched_at": "2026-07-26T11:49:19.163953+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2026-02-10T06:52:51Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "claude/update-product-buyer-data-M6fTU"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "sineeli"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "petridish123/Mathly",
+    "url": "https://github.com/petridish123/Mathly",
+    "fetched_at": "2026-07-26T11:49:19.719364+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-02-02T19:04:53Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "Project for BYU Ai Association Hackathon. ",
+      "license": null,
+      "owner_login": "petridish123"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "TTFEyb/streamlit-test",
+    "url": "https://github.com/TTFEyb/streamlit-test",
+    "fetched_at": "2026-07-26T11:49:20.277566+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-03-04T23:19:39Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "TTFEyb"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "PlaskF/AI-Mate",
+    "url": "https://github.com/PlaskF/AI-Mate",
+    "fetched_at": "2026-07-26T11:49:20.986842+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-12-03T03:06:21Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "OpenAI API를 활용한 AI 챗봇 서비스",
+      "license": null,
+      "owner_login": "PlaskF"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Chao1423/FinSageDemo",
+    "url": "https://github.com/Chao1423/FinSageDemo",
+    "fetched_at": "2026-07-26T11:49:21.515398+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-11-27T09:42:58Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "Chao1423"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "RIZAmohammadkhan/Searchbox",
+    "url": "https://github.com/RIZAmohammadkhan/Searchbox",
+    "fetched_at": "2026-07-26T11:49:22.144242+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-12-05T13:51:04Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "RIZAmohammadkhan"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Azmart/SchoolBot",
+    "url": "https://github.com/Azmart/SchoolBot",
+    "fetched_at": "2026-07-26T11:49:22.718769+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-07-27T16:15:08Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "Azmart"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "longxvu/Adaptive_CA",
+    "url": "https://github.com/longxvu/Adaptive_CA",
+    "fetched_at": "2026-07-26T11:49:23.319094+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2024-06-25T03:39:14Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "longxvu"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "ghughes13/linkedin-job-app-bot",
+    "url": "https://github.com/ghughes13/linkedin-job-app-bot",
+    "fetched_at": "2026-07-26T11:49:23.861552+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-12-02T18:19:14Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "python bot that applies to jobs on LinkedIn for me/you. ",
+      "license": null,
+      "owner_login": "ghughes13"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "IsJustJason/openai-assistants-ui",
+    "url": "https://github.com/IsJustJason/openai-assistants-ui",
+    "fetched_at": "2026-07-26T11:49:24.373831+00:00",
+    "core": {
+      "stargazer_count": 48,
+      "pushed_at": "2024-08-13T17:18:13Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "JavaScript",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "OpenAI Assistants API Interface, can use custom functions to perform actions on private networks.",
+      "license": null,
+      "owner_login": "IsJustJason"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "jh941213/math_tutor_openai_assistant_api",
+    "url": "https://github.com/jh941213/math_tutor_openai_assistant_api",
+    "fetched_at": "2026-07-26T11:49:25.209667+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2023-12-01T14:32:51Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "openai assistant api 기본예제 ",
+      "license": null,
+      "owner_login": "jh941213"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "pknb213/LangChain-Challenge",
+    "url": "https://github.com/pknb213/LangChain-Challenge",
+    "fetched_at": "2026-07-26T11:49:25.800167+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-07-30T04:42:51Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Jupyter Notebook",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "Nomad Coder",
+      "license": null,
+      "owner_login": "pknb213"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "DeAgusco/StudyX",
+    "url": "https://github.com/DeAgusco/StudyX",
+    "fetched_at": "2026-07-26T11:49:26.360344+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-05-30T13:20:14Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "bot",
+      "license": null,
+      "owner_login": "DeAgusco"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "JJamJaemin/SMU_Capston_BackEnd_Flask",
+    "url": "https://github.com/JJamJaemin/SMU_Capston_BackEnd_Flask",
+    "fetched_at": "2026-07-26T11:49:26.924473+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-06-16T17:13:26Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "Sangmyung University Capston BackEnd with Flask",
+      "license": null,
+      "owner_login": "JJamJaemin"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "smita-2184/studium",
+    "url": "https://github.com/smita-2184/studium",
+    "fetched_at": "2026-07-26T11:49:27.475313+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-06-05T07:54:29Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "smita-2184"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Tim-Elias/ek-log-server",
+    "url": "https://github.com/Tim-Elias/ek-log-server",
+    "fetched_at": "2026-07-26T11:49:28.043596+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-10-17T09:17:06Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "Tim-Elias"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "hajimin/GPT",
+    "url": "https://github.com/hajimin/GPT",
+    "fetched_at": "2026-07-26T11:49:28.576314+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-07-22T07:58:52Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "hajimin"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Oleg-Pashchenko/bitrix",
+    "url": "https://github.com/Oleg-Pashchenko/bitrix",
+    "fetched_at": "2026-07-26T11:49:29.112166+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-01-22T11:56:25Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "Oleg-Pashchenko"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "kozue-cc/python-assistant-chat",
+    "url": "https://github.com/kozue-cc/python-assistant-chat",
+    "fetched_at": "2026-07-26T11:49:29.680920+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2023-11-23T11:50:56Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "kozue-cc"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Neuromanxer/MindForge",
+    "url": "https://github.com/Neuromanxer/MindForge",
+    "fetched_at": "2026-07-26T11:49:30.219627+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-09-11T13:42:08Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "Neuromanxer"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "hey-aw/market-analysis",
+    "url": "https://github.com/hey-aw/market-analysis",
+    "fetched_at": "2026-07-26T11:49:30.748674+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-01-29T00:27:50Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Jupyter Notebook",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "hey-aw"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "jordanwhiguera/chatbot",
+    "url": "https://github.com/jordanwhiguera/chatbot",
+    "fetched_at": "2026-07-26T11:49:31.291700+00:00",
+    "core": {
+      "stargazer_count": 1,
+      "pushed_at": "2023-11-08T16:29:13Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "jordanwhiguera"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "DanyaKz/SurveyPs",
+    "url": "https://github.com/DanyaKz/SurveyPs",
+    "fetched_at": "2026-07-26T11:49:31.827596+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-04-04T16:12:08Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "HTML",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "DanyaKz"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "felicedev/study_server",
+    "url": "https://github.com/felicedev/study_server",
+    "fetched_at": "2026-07-26T11:49:32.418304+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-07-14T15:10:13Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "felicedev"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "mavasquez401/menuassistant",
+    "url": "https://github.com/mavasquez401/menuassistant",
+    "fetched_at": "2026-07-26T11:49:32.953248+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-07-20T03:40:26Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Jupyter Notebook",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "AI to understand menus",
+      "license": null,
+      "owner_login": "mavasquez401"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Concept-Bytes/HomePod",
+    "url": "https://github.com/Concept-Bytes/HomePod",
+    "fetched_at": "2026-07-26T11:49:33.489732+00:00",
+    "core": {
+      "stargazer_count": 36,
+      "pushed_at": "2024-09-10T23:52:02Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "Concept-Bytes"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "IACENTERCodee/spaceGPT-v2",
+    "url": "https://github.com/IACENTERCodee/spaceGPT-v2",
+    "fetched_at": "2026-07-26T11:49:34.056442+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-07-18T23:41:41Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "IACENTERCodee"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "SimonLondono01/PMapiAssistant",
+    "url": "https://github.com/SimonLondono01/PMapiAssistant",
+    "fetched_at": "2026-07-26T11:49:34.578995+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-04-05T01:32:38Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Jupyter Notebook",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "OpenAI API document retrieval for a Senior Project Manager Assistant",
+      "license": null,
+      "owner_login": "SimonLondono01"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "titou974/pythonIAchatbot",
+    "url": "https://github.com/titou974/pythonIAchatbot",
+    "fetched_at": "2026-07-26T11:49:35.140779+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-02-16T16:46:19Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "A Scrapping Conversational Chatbot IA",
+      "license": null,
+      "owner_login": "titou974"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "HassanAhmed0723/AskZ-Streamlit",
+    "url": "https://github.com/HassanAhmed0723/AskZ-Streamlit",
+    "fetched_at": "2026-07-26T11:49:35.692922+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-03-27T19:22:25Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "HassanAhmed0723"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "GayatriVaidya1110/travelsage",
+    "url": "https://github.com/GayatriVaidya1110/travelsage",
+    "fetched_at": "2026-07-26T11:49:36.174659+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-04-11T08:14:21Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "GayatriVaidya1110"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "abdullah0307/Judicial-GPT",
+    "url": "https://github.com/abdullah0307/Judicial-GPT",
+    "fetched_at": "2026-07-26T11:49:36.726111+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-07-09T14:20:32Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "abdullah0307"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "dan1587/Basketball-Quiz",
+    "url": "https://github.com/dan1587/Basketball-Quiz",
+    "fetched_at": "2026-07-26T11:49:37.317283+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-12-02T19:14:49Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "dan1587"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "ktb-23/malimo-ai",
+    "url": "https://github.com/ktb-23/malimo-ai",
+    "fetched_at": "2026-07-26T11:49:37.978073+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-09-07T00:57:58Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "ktb-23"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "jireh-father/test_repository",
+    "url": "https://github.com/jireh-father/test_repository",
+    "fetched_at": "2026-07-26T11:49:38.534420+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-03-17T11:26:12Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "jireh-father"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "bartohanew/DMLLM",
+    "url": "https://github.com/bartohanew/DMLLM",
+    "fetched_at": "2026-07-26T11:49:39.099918+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2023-12-22T02:54:31Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "bartohanew"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Dataherald/Assistant",
+    "url": "https://github.com/Dataherald/Assistant",
+    "fetched_at": "2026-07-26T11:49:39.644585+00:00",
+    "core": {
+      "stargazer_count": 24,
+      "pushed_at": "2024-05-21T06:49:13Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "Dataherald"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "lifelonglearning123/randd",
+    "url": "https://github.com/lifelonglearning123/randd",
+    "fetched_at": "2026-07-26T11:49:40.179417+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-06-24T22:01:34Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "master"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "lifelonglearning123"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "pfinorbi/integrate-openai",
+    "url": "https://github.com/pfinorbi/integrate-openai",
+    "fetched_at": "2026-07-26T11:49:40.692147+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2024-08-26T21:08:31Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "pfinorbi"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "Huzaifa1910/acoustic_bot",
+    "url": "https://github.com/Huzaifa1910/acoustic_bot",
+    "fetched_at": "2026-07-26T11:49:41.261230+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-06-19T21:22:29Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "Huzaifa1910"
+    },
+    "errors": {
+      "core": null
+    }
+  },
+  {
+    "full_name": "minaya-algora/smarterx_assistant",
+    "url": "https://github.com/minaya-algora/smarterx_assistant",
+    "fetched_at": "2026-07-26T11:49:41.866544+00:00",
+    "core": {
+      "stargazer_count": 0,
+      "pushed_at": "2025-06-18T12:59:43Z",
+      "is_archived": false,
+      "is_fork": false,
+      "primary_language": "Python",
+      "default_branch": "main"
+    },
+    "core_passive": {
+      "description": "",
+      "license": null,
+      "owner_login": "minaya-algora"
+    },
+    "errors": {
+      "core": null
+    }
+  }
+]

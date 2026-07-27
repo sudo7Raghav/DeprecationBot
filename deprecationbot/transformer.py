@@ -147,6 +147,27 @@ def transform_unit(
     Returns:
         TransformResult with status and (if ok) the new source code.
     """
+    # --- evidence-based safety guard -----------------------------------------
+    # Benchmark data (bench/truncation_bench.py, 2026-07-25):
+    #   ~100 lines: clean
+    #   ~200 lines: clean
+    #   ~300 lines: output truncation begins (finish_reason=max_tokens)
+    #   ~300 lines: structural integrity begins to fail
+    # Whole-file generation is only safe below this threshold.
+    _MAX_SAFE_LINES = 250
+
+    if len(source.splitlines()) > _MAX_SAFE_LINES:
+        return TransformResult(
+            status="deferred",
+            reason=(
+                f"file_exceeds_safe_size_for_whole_file_transform "
+                f"(file has {len(source.splitlines())} lines; "
+                f"safe limit is {_MAX_SAFE_LINES} lines. "
+                f"See bench/truncation_bench.py for evidence.)"
+            ),
+        )
+
+    # -------------------------------------------------------------------------
     try:
         if client is None:
             client = _get_deepseek_client()

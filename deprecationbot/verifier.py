@@ -162,7 +162,13 @@ class _InvariantExtractor(cst.CSTVisitor):
                         f"instructions ({name}=)"
                     )
 
-            # Content strings
+            # Content strings — handles both legacy and new API shapes:
+            #
+            #   Legacy:  messages.create(content="hello")
+            #   New:     responses.create(input=[{"role":"user","content":"hello"}])
+            #
+            # Both must normalise into the same message_contents list so the
+            # verifier can compare them despite their structural differences.
             if name in _CONTENT_KWARGS:
                 sv = _string_value(val)
                 if sv is not None:
@@ -171,6 +177,10 @@ class _InvariantExtractor(cst.CSTVisitor):
                     self.inv.non_literal_fields.add(
                         f"content ({name}=)"
                     )
+
+            # Responses-API input= list-of-dicts
+            if name == "input":
+                self._extract_input_contents(val)
 
             # Tools list
             if name == _TOOLS_KWARG:
@@ -193,6 +203,37 @@ class _InvariantExtractor(cst.CSTVisitor):
                             )
                 elif not _is_literal(val):
                     self.inv.non_literal_fields.add("tools")
+
+    def _extract_input_contents(self, val: cst.CSTNode) -> None:
+        """Extract content strings from an ``input=[...]`` list-of-dicts.
+
+        Handles the Responses-API shape:
+            input=[{"role": "user", "content": "hello"}]
+        """
+        if not isinstance(val, (cst.List, cst.Tuple)):
+            if not _is_literal(val):
+                self.inv.non_literal_fields.add("input")
+            return
+
+        for elem in (
+            val.elements if isinstance(val, (cst.List, cst.Tuple)) else []
+        ):
+            e_val = elem.value if hasattr(elem, "value") else elem
+            if not isinstance(e_val, cst.Dict):
+                continue
+            for dict_elem in e_val.elements:
+                key = dict_elem.key
+                key_str = None
+                if isinstance(key, cst.SimpleString):
+                    key_str = _string_value(key)
+                if key_str in _CONTENT_KWARGS:
+                    sv = _string_value(dict_elem.value)
+                    if sv is not None:
+                        self.inv.message_contents.append(sv)
+                    elif not _is_literal(dict_elem.value):
+                        self.inv.non_literal_fields.add(
+                            f"input.content ({key_str}=)"
+                        )
 
     def visit_Call(self, node: cst.Call) -> Optional[bool]:
         self._handle_call_args(node)
