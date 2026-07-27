@@ -122,9 +122,20 @@ def _get_deepseek_client():
 
 
 def _strip_markdown_fences(text: str) -> str:
-    """Remove markdown code fences from LLM output if present."""
-    # Remove leading ```python or ``` fences
-    text = re.sub(r"^```(?:python)?\s*\n", "", text)
+    """Remove markdown code fences and preamble from LLM output.
+
+    Handles patterns like:
+        The rewritten code is:
+        ```python
+        ...actual code...
+        ```
+    and plain fences without preamble.
+    """
+    # If there's an opening fence anywhere, drop everything before it
+    fence_match = re.search(r"^```(?:python)?\s*\n", text, re.MULTILINE)
+    if fence_match:
+        text = text[fence_match.end():]
+
     # Remove trailing ``` fences
     text = re.sub(r"\n```\s*$", "", text)
     return text.strip()

@@ -238,6 +238,7 @@ def migrate(ctx, path, write, recipe_path):
 
         console.print("\n[bold]  Migrating...[/bold]")
 
+        any_error = False
         for i, unit in enumerate(units, 1):
             result = transform_unit(unit, source, recipe)
 
@@ -260,6 +261,7 @@ def migrate(ctx, path, write, recipe_path):
                 continue
             elif result.status == "error":
                 console.print(f"  [red]Failed — {result.reason}[/red]")
+                any_error = True
                 continue
 
             # Show the generated output first, then verify
@@ -304,8 +306,13 @@ def migrate(ctx, path, write, recipe_path):
                 path_obj.write_text(final, encoding="utf-8")
                 console.print(f"[green]  ✔  Written to {path_obj}[/green]")
 
-        orig_lines = len(source.splitlines())
-        new_lines = len(source.splitlines())  # unchanged since we're dry-run
+        if any_error:
+            console.print(
+                f"\n[bold red]  Migration could not complete.[/bold red] "
+                f"[dim]See errors above. No files were modified.[/dim]"
+            )
+            sys.exit(EXIT_VERIFY_FAILED)
+
         console.print(
             f"\n[dim]── Migration preview complete ──[/dim]"
         )
