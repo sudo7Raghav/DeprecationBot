@@ -66,10 +66,10 @@ def _print_detections_table(
         console.print(f"[yellow]No detections found.[/yellow]")
         return
 
-    table = Table(title=title)
-    table.add_column("File", style="dim")
+    table = Table(title="Deprecated API Calls Found")
+    table.add_column("File", style="dim", min_width=30, max_width=60)
     table.add_column("Line", justify="right")
-    table.add_column("API Call", style="cyan")
+    table.add_column("API Call", style="cyan", min_width=30)
     table.add_column("Status")
 
     for d in confirmed:
