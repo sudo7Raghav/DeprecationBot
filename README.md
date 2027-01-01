@@ -6,7 +6,7 @@ DeprecationBot migrates that code to the Responses API, verifies the rewrite pre
 
 ---
 
-## What it does
+## What it does:
 
 ```diff
   from openai import OpenAI
